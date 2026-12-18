@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-18T15:44:48.022744Z",
+  "generated": "2026-12-18T18:40:26.347293Z",
   "playbooks": [
     {
       "id": "compare-options",
@@ -34,11 +34,13 @@
     {
       "id": "read-a-message",
       "title": "Read a message",
-      "description": "A short, neutral reading of one message between you and someone else: what it says, what it gives back, what it leaves unanswered, and where each of you stands. Paste a message you got, or a draft of your own to see how it reads before you send it.",
-      "needs": [],
+      "description": "A short, neutral reading of one message between you and someone else: what it says, what it gives back, what it leaves unanswered, and where each of you stands. Paste a message you got, or a draft of your own to see how it reads before you send it. It keeps notes about each person, so every reading builds on the ones before.",
+      "needs": [
+        "Notes"
+      ],
       "format": 1,
-      "md": "sha256:629d06ac66b216647f7967a3ae5030b9e04f6ac0de9a6b3cbbe8a08008ae6fc7",
-      "lock": "sha256:95ac488b62f8246e751e6464ae36cc8f454815b377c3a88324d33456c6c73dbc"
+      "md": "sha256:b4abc6e4f5660b1d0ee602880fd5e3eed3b88ede1b4c24024da220b5c682e47b",
+      "lock": "sha256:5c315d13082a35a277e8a122c1c82fad2361fc3a4c28159cce363cd03f3e44da"
     }
   ]
 }
