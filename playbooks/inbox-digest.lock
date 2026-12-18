@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "steps": {
+    "sort": {
+      "hash": "35a7b0a362a78026",
+      "kind": "write",
+      "readAs": "The model answers category, urgent, summary",
+      "pinned": true
+    },
+    "draft": {
+      "hash": "7c1ea44c1fb81b13",
+      "kind": "write",
+      "readAs": "The model writes this",
+      "pinned": true
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "index": 1,
+  "generated": "2026-12-18T15:44:48.022744Z",
+  "playbooks": [
+    {
+      "id": "compare-options",
+      "title": "Compare options",
+      "description": "Weigh a few options for a decision, one at a time, then get a recommendation you can check.",
+      "needs": [],
+      "format": 1,
+      "md": "sha256:cbc514f97a7d702c2fe283ce6e2f01f40898fe00557c12d8263890b860112049",
+      "lock": "sha256:b7914f7b995f0b973bbdd8becf290ceb2eb13c6e2d3a277ca595d8e70d565472"
+    },
+    {
+      "id": "inbox-digest",
+      "title": "Weekly inbox digest",
+      "description": "Sorts the week's mail and drafts a digest of what needs you. It needs a mail connection (an MCP server or an app tool) that can search messages.",
+      "needs": [
+        "Mail"
+      ],
+      "format": 1,
+      "md": "sha256:9dc69b486a32fc65d9f4299c18f493dac61cee1ba48de5a7c77b7b010ada7953",
+      "lock": "sha256:6091733bdbb6af3f22fcfd99985e8d19c0e65d25316156be78c4ad2efde6cab7"
+    },
+    {
+      "id": "meeting-notes",
+      "title": "Action items from meeting notes",
+      "description": "Paste the notes from a meeting and get a table of who does what, by when.",
+      "needs": [],
+      "format": 1,
+      "md": "sha256:98c4eef31e9ffbf13b67f66cdf778c2efbc9f97ea876856234e44302b5c89cc4",
+      "lock": "sha256:d7a2a103074e1e1bd017fa306fca8e4f611de45a49e91e06956ae0974a792efa"
+    },
+    {
+      "id": "read-a-message",
+      "title": "Read a message",
+      "description": "A short, neutral reading of one message between you and someone else: what it says, what it gives back, what it leaves unanswered, and where each of you stands. Paste a message you got, or a draft of your own to see how it reads before you send it.",
+      "needs": [],
+      "format": 1,
+      "md": "sha256:629d06ac66b216647f7967a3ae5030b9e04f6ac0de9a6b3cbbe8a08008ae6fc7",
+      "lock": "sha256:95ac488b62f8246e751e6464ae36cc8f454815b377c3a88324d33456c6c73dbc"
+    }
+  ]
+}

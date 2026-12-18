@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "steps": {
+    "find the items": {
+      "hash": "768d358706581266",
+      "kind": "write",
+      "readAs": "The model answers items",
+      "pinned": true
+    },
+    "details": {
+      "hash": "5fd2eea1caacc614",
+      "kind": "write",
+      "readAs": "The model answers owner, due, item",
+      "pinned": true
+    }
+  }
+}

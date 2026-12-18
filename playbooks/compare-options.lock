@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "steps": {
+    "options list": {
+      "hash": "62defff855c00f73",
+      "kind": "write",
+      "readAs": "The model answers choices",
+      "pinned": true
+    },
+    "weigh each": {
+      "hash": "f0fbc2d792feb5c4",
+      "kind": "write",
+      "readAs": "The model answers option, best for, pros, cons",
+      "pinned": true
+    },
+    "recommend": {
+      "hash": "600ef85c237b770f",
+      "kind": "write",
+      "readAs": "The model writes this",
+      "pinned": true
+    }
+  }
+}
