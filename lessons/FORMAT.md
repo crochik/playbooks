@@ -1,0 +1,226 @@
+# Lesson pack format
+
+A lesson pack is a folder of markdown files: a `README.md` that describes the
+pack and lists its lessons, and one file per lesson. It is plain text that a
+person can edit in any editor and a language model can write from this page.
+A pack never contains code; the app decides what each step does.
+
+```
+my-pack/
+  README.md
+  lessons/
+    explorer-1.1.md
+    explorer-1.2.md
+```
+
+In this repository each pack is a folder under `lessons/`. To try one
+while writing it, open the folder from Learn's **Lesson store** with
+**Open a folder…**. The app
+reads it again each time Learn opens or you press refresh, so you can edit a
+lesson and see the change straight away. Errors name the file and line.
+
+A lesson is a playbook with teaching steps: the playbook parser reads it
+too, so lessons also show on the Learn shelf of Playbooks. The official
+packs live in the public playbooks repository under `lessons/`, and the app
+picks up changes there without an update.
+
+## README.md: the pack
+
+```markdown
+---
+format: 1
+id: my-pack                      # unique, lowercase, no spaces
+author: Your name
+model:
+  requires: { tools: basic, context: 16K }
+  suggest: [Gemma 4 E2B, Gemma 4 E4B]
+  cloud: optional
+---
+
+# The pack's title
+
+One or two sentences on what the learner gets from it.
+
+## Explorer
+
+### A unit's title
+The unit's goal in one sentence.
+
+- [1.1 First lesson](lessons/explorer-1.1.md)
+- 1.2 A lesson still to write · intermediate
+```
+
+- `##` headings are paths: `Explorer` (curious people, no code), `Developer`
+  (building with AI), `Switchboard` (using the app). Use the ones you need.
+- `###` headings are units. The line under one is its goal.
+- Each list item is a lesson. A link is a written lesson; plain text
+  (`number title · level`) shows as coming soon. Levels: `beginner`,
+  `intermediate`, `advanced`.
+- `model.requires` is the least a model must do for the pack's lessons:
+  - `tools`: `none`, `basic` (calls a few simple tools) or `good`
+  - `context`: the smallest window, such as `4K`, `16K` or `32K`
+  - `thinking: true`, `vision: true` when a lesson needs them
+- `model.suggest`: models to offer when the learner has none that fits, best
+  first, by their name in the app's model list.
+- `model.cloud`: `optional` (lessons run on a free local model) or
+  `recommended`. The learner always chooses; the app asks before anything
+  costs money.
+
+## A lesson
+
+```markdown
+---
+id: explorer.1.3                 # path.number, matching the README
+path: explorer
+unit: "1.3"
+title: Dice in the machine
+level: beginner
+minutes: 8
+runs_on: local                   # local | local-cloud-optional | cloud-required
+requires: { tools: none, context: 4K }   # optional: overrides the pack's
+summary: Same question, same answer? Watch a model pick its next word.
+---
+
+## Predict
+If you ask a model the same thing twice, do you get the same answer?
+
+- Always the same
+- Always different
+- [x] It depends on a setting
+
+## Try it
+Temperature: 0
+New chat each time: yes
+Wait for: 2 replies
+
+Send "Write a one-line slogan for a bakery", then send it again.
+
+## What happened
+### If right
+You called it.
+
+### If wrong
+It depends on a setting: the temperature.
+
+## Local vs cloud
+Cloud models pick words the same way. Paying buys better word choices, not
+less randomness.
+```
+
+The guide shows one step at a time. Each step is a `##` heading from this
+list, with the guide's words under it as ordinary markdown paragraphs.
+Step text is markdown: **bold**, `inline code`, links, and a short fenced
+code block (```` ```dart ````, ten lines or so) keep their shape in the guide.
+
+| Step | What the learner sees | Under the heading |
+| --- | --- | --- |
+| `## Read` | The guide says something; Next goes on | Text |
+| `## Predict` | A question to answer before trying | The question, then two or more choices as a list. Mark the right one `- [x]`, or none when any answer is fine |
+| `## Try it` | Something to do in the lesson's chat | Option lines (below), a blank line, then what to do |
+| `## What happened` | Compares the result with the last prediction | `### If right` and `### If wrong`, each with text |
+| `## Check` | A quick question with feedback | The question, choices with the right one marked `- [x]`, then `### Why` with the explanation |
+| `## Look` | Opens "What the app sent": every request the lesson made | Text explaining what to notice |
+| `## Studio` | A full-width view for an idea a chat can't show | `Kind: sampler`, `Prompt: …`, the text, then each next word and its chance: `- mat: 52%` |
+| `## Local vs cloud` | The closing card: model used, cost, privacy | When a cloud model would be worth it |
+
+`## Try it` options, each on its own line straight under the heading:
+
+- `Wait for: a reply`, `2 replies`, `a new chat`, or `nothing` (the default:
+  Next is always on)
+- `Temperature: 0` sets the lesson model's temperature from this step on
+- `New chat each time: yes` starts a fresh chat after each reply, so every
+  try sends the model the same words; the guide lists the replies
+
+- `Prompt: …` is what to send. In a notebook it is the step's cell, ready
+  to run or edit. In a chat lesson the learner types their own, and the
+  lesson eval sends this one: give every practice `## Try it` that asks for
+  a reply a `Prompt:`
+- `Expect: it emails the notes to the team, not to billing` says what this
+  step is for. The learner never sees it: the lesson eval asks the lesson's
+  model whether it happened, so you learn which lessons miss their point on
+  a model
+
+Other lines that look like options (such as `Ask: What's my name?`) are just
+text.
+
+## Lessons in the app
+
+A lesson about the app itself (adding a model, making a project) runs in
+the real app instead of a practice chat: add `runs_in: app` to the front
+matter. Learn closes, and the guide docks beside the app until the lesson
+ends. In such a lesson a `## Try it` can also have:
+
+- `Open: settings.models`: an action to run as the step starts, from the
+  app's command palette (`chat.new`, `project.new`, `settings.models`,
+  `settings.mcpServers`, `settings.skills`, `mcp.addDemo`, `mcp.activity`,
+  `cases.new`, `goto.cases`, `goto.mcp`, `goto.network`, …)
+- `Wait for:` what the learner does in the app: `a reply`, `a new chat`,
+  `a model is added`, `a model is chosen`, `a file is sent`,
+  `a project is created`, `a server is connected`, `a case is created`
+
+`## Look`, `## Studio`, notebooks and lesson tools need the practice chat.
+An app lesson uses the learner's own models, so the pack's model needs
+don't apply to it.
+
+## Notebooks, files and tools
+
+A lesson can give the model real work: files from the pack and tools that
+use them. These front matter lines turn it on:
+
+```yaml
+layout: notebook                 # cells instead of one chat
+tools: [documents, outbox]       # lesson tools, see below
+documents: [files/notes.md, files/team.md]   # paths from the pack folder
+```
+
+In a notebook the lesson's files sit at the top (the learner can open and
+edit them), then a cell for each `## Try it` that has a `Prompt:`. A cell
+keeps its prompt and output and can run again; each run starts a new chat.
+
+| Tool | What the model can do |
+| --- | --- |
+| `documents` | `search_documents` and `read_document` over the lesson's `documents` |
+| `outbox` | `send_email`; the app asks in its usual approval dialog before each one, and "sent" mail lands in a pretend outbox |
+
+A `## What happened` after a tool lesson can follow what the model did
+instead of the prediction: add `Watch: send_email mentioning
+billing@x.example` (a tool name, and optionally text its arguments
+contain) and use `### If it did` and `### If it didn't`. A call counts
+whether the learner ran or declined it.
+
+For anything a tool name can't catch, ask the model instead: add
+`Judge: Did it say it doesn't know your name?` and use `### If yes` and
+`### If no`. When the step opens, the lesson's model (at temperature 0, in
+a chat of its own) reads a transcript of every chat since the last judged
+step (the learner's words, tool calls, tool results and replies) and
+answers yes or no with a reason. The guide shows the matching branch and
+the reason; the learner can say "Not right?" to see the other one, or check
+again after more tries. If the model can't answer, the guide falls back to
+the prediction, as without `Judge:`. Ask one plain yes-or-no question about
+what the transcript shows. `Judge:` needs the practice chat, so not in
+`runs_in: app` lessons, and a step has either `Watch:` or `Judge:`.
+
+Lesson tools exist only in the lesson and reach nothing of the learner's.
+Keep files under 20K characters each: small models read them whole.
+`lessons/explorer-6.5.md` is a full example.
+
+## Rules that make a good lesson
+
+- One idea per lesson, built on a common misconception. Predict first, then
+  try it, then explain what happened.
+- Every lesson runs on a free model on the device. Say what changes on a
+  cloud model, what it costs and who sees the words, in `## Local vs cloud`.
+- Keep each step to a few sentences. The learner is reading beside a chat.
+- End with `## Local vs cloud`.
+- Lessons run in a practice chat that never touches the learner's own chats,
+  settings or files. A lesson can't ask for passwords, keys or personal
+  details, and must not tell the learner to type them.
+
+## Asking an LLM to write a lesson
+
+Give it this page and say what the lesson should teach, for example:
+
+> Using the lesson format below, write lesson explorer.2.1 "Built into your
+> device" for beginners: what the phone's or computer's built-in model is
+> good and bad at, tried in the chat. No tools, 4K context. Return only the
+> markdown file.
