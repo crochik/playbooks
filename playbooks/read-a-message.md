@@ -3,7 +3,10 @@
 A short, neutral reading of one message between you and someone else:
 what it says, what it gives back, what it leaves unanswered, and where
 each of you stands. Paste a message you got, or a draft of your own to
-see how it reads before you send it.
+see how it reads before you send it. It keeps notes about each person, so
+every reading builds on the ones before.
+
+Needs: Notes.
 
 Asks for:
 - person: who you are talking with
@@ -11,6 +14,10 @@ Asks for:
 - message: the message, pasted as it is
 - earlier: what was said before, optional
 - notes: what you know about them, optional
+
+## Remembered
+Use Notes › read with name: **person**.
+Call it **history**.
 
 ## Read
 Two people, me and **person**, are working something out by talking.
@@ -23,8 +30,8 @@ what the other said or is, or confirms having heard it. A message that
 presumes, imposes, ignores or does not land gives no receipt.
 
 Read the **message**, written by **from**, in my conversation with
-**person**. Use **earlier** and **notes** for context when they are
-there. Read what the message does, not only what it says: what it gives
+**person**. Use **earlier**, **notes** and **history** (what earlier
+readings noted about **person**) for context when they are there. Read what the message does, not only what it says: what it gives
 back, what it presumes, and what it leaves out.
 
 decide:
@@ -38,6 +45,7 @@ decide:
 - receipt on energy: yes or no
 - receipt on seeing: yes or no
 - receipt on together: yes or no
+- to remember: one or two sentences worth keeping about where things stand with them, without saying what anyone wants or feels
 
 The reading never says what anyone wants, is trying to do, avoids or
 feels: the speaker owns what they meant.
@@ -46,6 +54,9 @@ feels: the speaker owns what they meant.
 Does the **reading** stay with what was said, without saying what
 anyone wants, is trying to do, avoids or feels?
 If not, go to Read, at most twice.
+
+## Remember
+Use Notes › add with name: **person**, text: **to remember**, label: Read a message.
 
 ## Show
 Show me the **read**.

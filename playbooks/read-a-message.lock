@@ -2,9 +2,9 @@
   "format": 1,
   "steps": {
     "read": {
-      "hash": "e44acca4c7dea261",
+      "hash": "a694348e67f43f7b",
       "kind": "write",
-      "readAs": "The model answers reading, gives back, unanswered, where i stand, where they stand, shared, hearing, receipt on energy, receipt on seeing, receipt on together",
+      "readAs": "The model answers reading, gives back, unanswered, where i stand, where they stand, shared, hearing, receipt on energy, receipt on seeing, receipt on together, to remember",
       "pinned": true
     }
   }
