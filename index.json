@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-18T18:51:51.160989Z",
+  "generated": "2026-12-19T17:19:48.187043Z",
   "playbooks": [
     {
       "id": "compare-options",
@@ -10,6 +10,17 @@
       "format": 1,
       "md": "sha256:cbc514f97a7d702c2fe283ce6e2f01f40898fe00557c12d8263890b860112049",
       "lock": "sha256:b7914f7b995f0b973bbdd8becf290ceb2eb13c6e2d3a277ca595d8e70d565472"
+    },
+    {
+      "id": "email-triage",
+      "title": "Email triage",
+      "description": "Reads a folder of emails saved as .eml files, one email per file. For each one it finds who wrote it, their address and how they feel, drafts a reply and saves it as an .eml file in the chat's own files. Then it shows a table.",
+      "needs": [
+        "Files"
+      ],
+      "format": 1,
+      "md": "sha256:8ab04630c2cc18a83334fb6cac4a82f7ebad729fd09a56f15b47b03bae0b54e7",
+      "lock": "sha256:54514cc9ab7cf8f91eb73ff02b691fccc04f2c1b2876651adb7fb9ec31be8d12"
     },
     {
       "id": "inbox-digest",
