@@ -5,20 +5,23 @@ assistant, written as plain sentences in markdown: it asks you for what it
 needs, uses the app's tools, has a model write where writing is needed, checks
 its own work, and shows a result you can copy, save or send to a chat.
 
-Switchboard shows these on its **Official** shelf, and the lessons in Learn
-and on the **Learn** shelf. It checks this repository for new and updated
-ones, so they arrive without an app update. To try one,
-open Playbooks in Switchboard and run it, or use Make a copy to change it.
+Everything comes in **books**: a folder with a cover, an index page, and the
+playbooks or lessons it holds. Switchboard shows the books on its
+**Official** shelf, with their lessons in Learn too. It checks this
+repository for new and updated ones, so they arrive without an app update.
+To try one, open Playbooks in Switchboard and open a book.
 
 ## What's here
 
-- `playbooks/<name>.md`: the playbook.
-- `playbooks/<name>.lock`: how each step was read when it was prepared, so it
-  runs the same way every time.
-- `lessons/<pack>/`: a pack of Learn lessons: a `README.md` with the
-  outline, `lessons/*.md` and the `files/` they work on. A lesson is a
-  playbook with teaching steps (Predict, Try it, What happened, …), shown one
-  at a time beside a practice chat. `lessons/FORMAT.md` describes the format.
+- `books/<book>/`: a book. [FORMAT.md](FORMAT.md) describes it.
+  - `COVER.md`: what the book is, shown before it is opened.
+  - `INDEX.md`: the book's first page, linking to what is in it.
+  - `playbooks/<name>.md`, and `<name>.lock`: a playbook, and how each step
+    was read when it was prepared, so it runs the same way every time.
+  - `README.md` and `lessons/*.md`: Learn lessons and their outline. A lesson
+    is a playbook with teaching steps (Predict, Try it, What happened, …),
+    shown one at a time beside a practice chat.
+  - `files/`: what the pages and lessons link to or work on.
 - `mcp/servers.json`: the Recommended MCP servers in Switchboard's Browse
   servers view, by category, with what each costs and how it signs in.
   `mcp/README.md` says what gets in.
