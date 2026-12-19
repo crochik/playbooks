@@ -1,0 +1,22 @@
+# Quick checks on every pull request: file names, sizes and the shape of each
+# lesson pack. They need no secrets and change nothing. The full checks (that
+# each step reads, that lessons parse) and index.json are run by a maintainer
+# before merging.
+name: Quick check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check files
+        run: python3 -I .github/quick_check.py
