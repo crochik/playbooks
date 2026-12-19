@@ -19,6 +19,9 @@ open Playbooks in Switchboard and run it, or use Make a copy to change it.
   outline, `lessons/*.md` and the `files/` they work on. A lesson is a
   playbook with teaching steps (Predict, Try it, What happened, …), shown one
   at a time beside a practice chat. `lessons/FORMAT.md` describes the format.
+- `mcp/servers.json`: the Recommended MCP servers in Switchboard's Browse
+  servers view, by category, with what each costs and how it signs in.
+  `mcp/README.md` says what gets in.
 - `index.json`: the list the app reads, with a hash of each file. It is
   generated; don't edit it by hand.
 
