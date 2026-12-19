@@ -1,0 +1,90 @@
+# Checks every playbook and lesson pack, and keeps index.json up to date.
+#
+# On a pull request it runs the same checks the app's authors run before
+# publishing and fails with the file and line of each problem. On main it
+# also regenerates index.json and commits it when the list or a hash changed,
+# so contributors never edit index.json by hand.
+#
+# The checker is private, so the workflow fetches it with the CHECKER_TOKEN
+# secret: a fine-grained token with read-only Contents on crochik/chat_llm.
+#
+# pull_request_target runs this file as it is on main, with the secret, even
+# for pull requests from forks. That is safe only because nothing from the
+# pull request is ever run: its files are checked out into content/ and read
+# as text by the checker. Keep it that way.
+name: Check
+
+on:
+  pull_request_target:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      FLUTTER_VERSION: 3.50.2
+    steps:
+      - name: Get the playbooks to check
+        uses: actions/checkout@v7
+        with:
+          # The pull request's files on a pull request, else this branch.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          path: content
+          # Only the push to main below needs to write.
+          persist-credentials: ${{ github.event_name != 'pull_request_target' }}
+
+      - name: Get the checker
+        uses: actions/checkout@v7
+        with:
+          repository: crochik/chat_llm
+          token: ${{ secrets.CHECKER_TOKEN }}
+          path: checker
+          persist-credentials: false
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Check playbooks
+        working-directory: checker/packages/chat_llm_playbook
+        env:
+          PLAYBOOKS_REPO: ${{ github.workspace }}/content
+        run: |
+          flutter pub get
+          flutter test tool/publish_playbooks.dart --reporter expanded
+
+      - name: Check lesson packs
+        working-directory: checker/packages/chat_llm_learn
+        env:
+          PLAYBOOKS_REPO: ${{ github.workspace }}/content
+        run: |
+          flutter pub get
+          flutter test tool/publish_lessons.dart --reporter expanded
+
+      - name: Commit index.json
+        if: github.event_name != 'pull_request_target' && github.ref == 'refs/heads/main'
+        working-directory: content
+        run: |
+          # The checks above rewrote index.json; its time stamp alone is no change.
+          if git show HEAD:index.json > /tmp/before.json 2>/dev/null \
+            && [ "$(jq -S 'del(.generated)' /tmp/before.json)" = "$(jq -S 'del(.generated)' index.json)" ]; then
+            echo "index.json is up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "Update index.json"
+          git push

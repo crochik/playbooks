@@ -24,9 +24,10 @@ open Playbooks in Switchboard and run it, or use Make a copy to change it.
 
 ## Adding or changing a playbook or a lesson
 
-Open a pull request against `main`. Before it merges, the playbooks and
-lessons are checked and `index.json` is regenerated. Apps read the `stable` branch, which
-is moved up to `main` to publish.
+Anyone can contribute: see [CONTRIBUTING.md](CONTRIBUTING.md). Open a pull
+request against `main`. A check reads every playbook and lesson on each pull
+request, and `index.json` is regenerated when it merges. Apps read the
+`stable` branch, which is moved up to `main` to publish.
 
 ## Licence
 
