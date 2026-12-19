@@ -9,11 +9,13 @@ computer (Mac, Windows or Linux) to try what you write.
 1. Fork this repository and clone your fork.
 2. Write or change a playbook or a lesson pack, and try it in Switchboard
    (below).
-3. Open a pull request against `main`. A check reads every playbook and
-   lesson. If it fails, its log names the file and line of each problem.
-   Fix those and push again.
-4. Once it is merged, `index.json` is regenerated for you. Don't edit it by
-   hand. New and changed items reach the app when `main` is published to
+3. Open a pull request against `main`. A quick check looks at file names,
+   sizes and each pack's shape, and its log names any problem. Fix those and
+   push again.
+4. A maintainer then runs the app's full checks (that every step was read and
+   every lesson parses), and tells you on the pull request if anything needs
+   changing. Once it is merged, they regenerate `index.json`. Don't edit it
+   by hand. New and changed items reach the app when `main` is published to
    the `stable` branch.
 
 ## A playbook
@@ -30,7 +32,7 @@ also explains each step as you write.
    follows the lock, even on a small model.
 4. Run it a few times, then commit both the `.md` and the `.lock`.
 
-Rules the check applies:
+Rules the checks apply:
 
 - File names are lower case letters, digits, dots and dashes.
 - Every step must be read in the lock, unless the playbook says what tools it
@@ -51,7 +53,7 @@ lessons, the lessons under `lessons/`, and any `files/` they work on.
    name the file and line.
 3. Put your name in the pack's `author:`. It is shown with the pack.
 
-Rules the check applies:
+Rules the checks apply:
 
 - The folder is named after the pack's `id`.
 - Every lesson has `path:` and `unit:` in its front matter and no errors.
