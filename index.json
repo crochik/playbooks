@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-19T17:36:06.040006Z",
+  "generated": "2026-12-20T00:50:33.487064Z",
   "playbooks": [],
   "packs": [
     {
@@ -10,8 +10,8 @@
       "format": 1,
       "folder": "books/learn-ai",
       "files": {
-        "COVER.md": "sha256:5bb47ffb060275a034c2f04d0107fcfdfaadb182fdd87d6cb082eb4921013df1",
-        "INDEX.md": "sha256:31a13d6a6ff32b0cb5a9a2c0a914cfeccbedb9b7530b8c35508cf7afa81bcd97",
+        "COVER.md": "sha256:a303e2566207c32c06a5ad59fd293c302fe35db9f21ac0cfdee367bb100d6373",
+        "INDEX.md": "sha256:0b2dce63e957703c8b93057f8fa176c98d0d757fccfa0c6d6ab8d0a027ab9ac3",
         "README.md": "sha256:381a52f1b6aff859c97a1387eac9c036e8e64fc298b113618ec30e5ec7da8581",
         "files/acme-old-quote.md": "sha256:1c2effd1c0574fdd017bb7982e6925e7492c3a239c9e847b81e0debcbd47772a",
         "files/dev/handbook-leave.md": "sha256:69e7b8777d327ab90e3654c9f08808bee492effac9e322595612ba8b1d86f6ef",
@@ -123,7 +123,7 @@
     {
       "id": "everyday",
       "title": "Everyday playbooks",
-      "description": "Four small programs for things that come up every week: weighing a decision, turning meeting notes into action items, reading a message calmly before you answer it, and a digest of the week's mail.",
+      "description": "Four small programs for weekly chores, written as plain steps you can read, run and change.",
       "author": "Switchboard",
       "tags": [
         "writing",
@@ -134,8 +134,8 @@
       "format": 1,
       "folder": "books/everyday",
       "files": {
-        "COVER.md": "sha256:b279b641f17d3294ac15cbdee7a983aecf2e73422507d2725abc57546ac5cfb4",
-        "INDEX.md": "sha256:d573441ff31f4f386fa848327f614911ba7c8755f2e2225ae53548d485388e96",
+        "COVER.md": "sha256:f9ec0349c1c1bcb42afd1be3cf315248106f4bfd280970e5e93b0124ffc4a3b5",
+        "INDEX.md": "sha256:3de7d690813373a88317fb4782b5d220c3b755d66edc7c488cc822ef1d0e73f6",
         "playbooks/compare-options.lock": "sha256:b7914f7b995f0b973bbdd8becf290ceb2eb13c6e2d3a277ca595d8e70d565472",
         "playbooks/compare-options.md": "sha256:cbc514f97a7d702c2fe283ce6e2f01f40898fe00557c12d8263890b860112049",
         "playbooks/inbox-digest.lock": "sha256:6091733bdbb6af3f22fcfd99985e8d19c0e65d25316156be78c4ad2efde6cab7",
@@ -149,19 +149,12 @@
     {
       "id": "learn-ai",
       "title": "Learn AI by trying it",
-      "description": "Short, hands-on experiments with a guide beside you. Predict what a model will do, try it, and see what really happened and why.",
-      "author": "Switchboard",
-      "tags": [
-        "learning",
-        "beginners",
-        "developers",
-        "local models"
-      ],
+      "description": "**The goal:** understand what an AI model really does well enough to choose one, ask it well, and know when not to trust it. Not by reading about it, but by watching it happen on your own screen.",
       "format": 1,
       "folder": "books/learn-ai",
       "files": {
-        "COVER.md": "sha256:5bb47ffb060275a034c2f04d0107fcfdfaadb182fdd87d6cb082eb4921013df1",
-        "INDEX.md": "sha256:31a13d6a6ff32b0cb5a9a2c0a914cfeccbedb9b7530b8c35508cf7afa81bcd97",
+        "COVER.md": "sha256:a303e2566207c32c06a5ad59fd293c302fe35db9f21ac0cfdee367bb100d6373",
+        "INDEX.md": "sha256:0b2dce63e957703c8b93057f8fa176c98d0d757fccfa0c6d6ab8d0a027ab9ac3",
         "README.md": "sha256:381a52f1b6aff859c97a1387eac9c036e8e64fc298b113618ec30e5ec7da8581",
         "files/acme-old-quote.md": "sha256:1c2effd1c0574fdd017bb7982e6925e7492c3a239c9e847b81e0debcbd47772a",
         "files/dev/handbook-leave.md": "sha256:69e7b8777d327ab90e3654c9f08808bee492effac9e322595612ba8b1d86f6ef",
