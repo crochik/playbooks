@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-20T01:18:42.099278Z",
+  "generated": "2026-12-20T14:33:00.793338Z",
   "playbooks": [],
   "packs": [
     {
@@ -135,9 +135,11 @@
       "folder": "books/everyday",
       "files": {
         "COVER.md": "sha256:f9ec0349c1c1bcb42afd1be3cf315248106f4bfd280970e5e93b0124ffc4a3b5",
-        "INDEX.md": "sha256:3de7d690813373a88317fb4782b5d220c3b755d66edc7c488cc822ef1d0e73f6",
+        "INDEX.md": "sha256:3431fa32b215fa6a7408fe9fd93fe86a91a79946e7c4ddb1a807046fd35dc2ef",
         "playbooks/compare-options.lock": "sha256:b7914f7b995f0b973bbdd8becf290ceb2eb13c6e2d3a277ca595d8e70d565472",
         "playbooks/compare-options.md": "sha256:cbc514f97a7d702c2fe283ce6e2f01f40898fe00557c12d8263890b860112049",
+        "playbooks/email-triage.lock": "sha256:54514cc9ab7cf8f91eb73ff02b691fccc04f2c1b2876651adb7fb9ec31be8d12",
+        "playbooks/email-triage.md": "sha256:8ab04630c2cc18a83334fb6cac4a82f7ebad729fd09a56f15b47b03bae0b54e7",
         "playbooks/inbox-digest.lock": "sha256:6091733bdbb6af3f22fcfd99985e8d19c0e65d25316156be78c4ad2efde6cab7",
         "playbooks/inbox-digest.md": "sha256:9dc69b486a32fc65d9f4299c18f493dac61cee1ba48de5a7c77b7b010ada7953",
         "playbooks/meeting-notes.lock": "sha256:d7a2a103074e1e1bd017fa306fca8e4f611de45a49e91e06956ae0974a792efa",

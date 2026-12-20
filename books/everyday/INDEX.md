@@ -64,6 +64,16 @@ digest with the urgent items first, then checks none were left out.
 *Use it for* a Monday catch-up. It needs a mail connection: an MCP server
 or an app tool that can search your messages.
 
+[Email triage](playbooks/email-triage.md) works through a folder of
+emails saved as .eml files, one per file. For each one it finds who wrote
+it, their address and how they sound (positive, neutral or negative),
+drafts a reply and saves it as an .eml file in the chat's own files, then
+shows everyone in a table.
+
+*Use it for* a pile of exported messages: a support inbox, replies to a
+form, a backlog. Pick the folder as a drive, or mount it in a chat and ask
+the chat to run it. It does up to 100 emails a run.
+
 ## Make your own
 
 Open any of these and use **Make a copy** to change a step, or start one

@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "steps": {
+    "understand": {
+      "hash": "70974f7e9319489d",
+      "kind": "write",
+      "readAs": "The model answers file, name, email, subject, message id, sentiment, summary",
+      "pinned": true
+    },
+    "draft": {
+      "hash": "90796c7b656d5f9a",
+      "kind": "write",
+      "readAs": "The model answers eml",
+      "pinned": true
+    }
+  }
+}
