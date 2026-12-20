@@ -36,6 +36,11 @@ description: One sentence for lists.   # optional: else the first paragraph
 Small programs for things you do every week…
 ```
 
+The app keeps only some books on the device; the rest are listed by their
+cover until someone gets them. So the cover, its `description` and its
+`tags` are what people search and filter by. A value with `: ` in it needs
+quotes (`description: "Two parts: this and that."`).
+
 ## INDEX.md
 
 The index is the book's first page. It opens where a playbook's steps or a

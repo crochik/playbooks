@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-20T00:50:33.487064Z",
+  "generated": "2026-12-20T01:18:42.099278Z",
   "playbooks": [],
   "packs": [
     {
@@ -10,7 +10,7 @@
       "format": 1,
       "folder": "books/learn-ai",
       "files": {
-        "COVER.md": "sha256:a303e2566207c32c06a5ad59fd293c302fe35db9f21ac0cfdee367bb100d6373",
+        "COVER.md": "sha256:7b388681d4faca9164d967928de37c59f2cd8230ab899913394fe0be23ffb7f3",
         "INDEX.md": "sha256:0b2dce63e957703c8b93057f8fa176c98d0d757fccfa0c6d6ab8d0a027ab9ac3",
         "README.md": "sha256:381a52f1b6aff859c97a1387eac9c036e8e64fc298b113618ec30e5ec7da8581",
         "files/acme-old-quote.md": "sha256:1c2effd1c0574fdd017bb7982e6925e7492c3a239c9e847b81e0debcbd47772a",
@@ -149,11 +149,18 @@
     {
       "id": "learn-ai",
       "title": "Learn AI by trying it",
-      "description": "**The goal:** understand what an AI model really does well enough to choose one, ask it well, and know when not to trust it. Not by reading about it, but by watching it happen on your own screen.",
+      "description": "Short hands-on experiments with a guide. Predict what a model will do, try it, and see why.",
+      "author": "Switchboard",
+      "tags": [
+        "learning",
+        "beginners",
+        "developers",
+        "local models"
+      ],
       "format": 1,
       "folder": "books/learn-ai",
       "files": {
-        "COVER.md": "sha256:a303e2566207c32c06a5ad59fd293c302fe35db9f21ac0cfdee367bb100d6373",
+        "COVER.md": "sha256:7b388681d4faca9164d967928de37c59f2cd8230ab899913394fe0be23ffb7f3",
         "INDEX.md": "sha256:0b2dce63e957703c8b93057f8fa176c98d0d757fccfa0c6d6ab8d0a027ab9ac3",
         "README.md": "sha256:381a52f1b6aff859c97a1387eac9c036e8e64fc298b113618ec30e5ec7da8581",
         "files/acme-old-quote.md": "sha256:1c2effd1c0574fdd017bb7982e6925e7492c3a239c9e847b81e0debcbd47772a",

@@ -2,7 +2,7 @@
 title: Learn AI by trying it
 author: Switchboard
 tags: [learning, beginners, developers, local models]
-description: Short hands-on experiments with a guide: predict what a model will do, try it, see why.
+description: Short hands-on experiments with a guide. Predict what a model will do, try it, and see why.
 ---
 # Learn AI by trying it
 

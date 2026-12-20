@@ -87,6 +87,13 @@ if os.path.isdir("books"):
                 fm = front_matter(f.read()) or {}
             if not fm.get("author"):
                 problems.append(f"{cover}: put your name in author:.")
+            with open(cover, encoding="utf-8") as f:
+                head = f.read().split("\n---", 1)[0]
+            for line in head.splitlines()[1:]:
+                # The app reads front matter as YAML: a plain value can't hold ": ".
+                m = re.match(r"^([A-Za-z_]+):\s*(.*)$", line)
+                if m and ": " in m.group(2) and not m.group(2).startswith(("'", '"')):
+                    problems.append(f"{cover}: put quotes around the {m.group(1)}: value, it has \": \" in it.")
             if fm.get("image") and resolve(fm["image"], "COVER.md") not in have:
                 problems.append(f"{cover}: the image {fm['image']} is not in the book.")
         for rel in files:
