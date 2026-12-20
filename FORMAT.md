@@ -1,30 +1,100 @@
-# Lesson pack format
+# Book format
 
-A lesson pack is a folder of markdown files: a `README.md` that describes the
-pack and lists its lessons, and one file per lesson. It is plain text that a
-person can edit in any editor and a language model can write from this page.
-A pack never contains code; the app decides what each step does.
+Everything here comes in **books**. A book is a folder of plain markdown
+under `books/`: a cover, an optional index page, and the playbooks or
+lessons it holds, with any files they link to. A person can edit it in any
+editor, and a language model can write it from this page. A book never
+contains code; the app decides what each step does.
 
 ```
-my-pack/
+books/my-book/
+  COVER.md          what the book is, shown before it is opened
+  INDEX.md          optional: the book's first page
+  playbooks/        playbooks: name.md, and the name.lock the app writes
+  lessons/          lessons, listed by a README.md outline (see below)
+  files/            anything the pages link to: notes, examples, pictures
+```
+
+A book can hold playbooks, lessons or both. The folder name is the book's
+id: lower case letters, digits, dots and dashes.
+
+## COVER.md
+
+The cover helps someone decide whether the book is worth opening. Keep it
+short: what the book does, who it is for, what it needs.
+
+```markdown
+---
+title: Everyday playbooks
+author: Your name
+tags: [writing, decisions]
+image: files/cover.png        # optional
+description: One sentence for lists.   # optional: else the first paragraph
+---
+# Everyday playbooks
+
+Small programs for things you do every week…
+```
+
+The app keeps only some books on the device; the rest are listed by their
+cover until someone gets them. So the cover, its `description` and its
+`tags` are what people search and filter by. A value with `: ` in it needs
+quotes (`description: "Two parts: this and that."`).
+
+## INDEX.md
+
+The index is the book's first page. It opens where a playbook's steps or a
+lesson's guide would be, and every playbook and lesson in the book has a
+**Book index** button that comes back to it. Write it like the opening page
+of a guide: what is in the book, in what order, and why. Link to anything:
+
+- `[Compare options](playbooks/compare-options.md)` opens that playbook.
+- `[First contact](lessons/explorer-1.1.md)` opens that lesson in Learn.
+- `[the sample notes](files/notes.md)` shows that file, as a page, over the
+  book. Links in it work the same way.
+- `![a diagram](files/diagram.png)` draws a picture from the book.
+- `[the docs](https://example.com)` opens in the browser.
+
+Without an index, the cover's text is the book's first page.
+
+## Links everywhere
+
+Links work the same in the cover, the index, the files, and the text of
+playbooks and lessons. A path is relative to the file it is written in, as
+on GitHub: from `lessons/explorer-1.1.md`, the notes are
+`../files/notes.md`. A path that starts with `/` starts at the book's
+folder. Links can't leave the book, and pictures only come from the book, so
+opening a book never reaches out to other sites on its own. Each file can be
+at most 1 MB, and 256 KB for a lesson's text.
+
+## Trying a book while you write it
+
+In Switchboard on a computer, open **Playbooks** and choose **Open folder**
+with your clone's `books/` folder. Each book shows with its cover, and its
+playbooks open from its index. For lessons, open the book's folder from
+Learn's **Lesson store** with **Open a folder…**. The app reads files again
+each time, so an edit shows straight away.
+
+# Lesson format
+
+A book with lessons is a **lesson pack**: it has a `README.md` that lists
+its lessons, and one file per lesson in `lessons/`. A lesson is a playbook
+with teaching steps: the playbook parser reads it too, so lessons also show
+on the Learn shelf of Playbooks.
+
+```
+books/my-pack/
+  COVER.md
+  INDEX.md
   README.md
   lessons/
     explorer-1.1.md
     explorer-1.2.md
 ```
 
-In this repository each pack is a folder under `lessons/`. To try one
-while writing it, open the folder from Learn's **Lesson store** with
-**Open a folder…**. The app
-reads it again each time Learn opens or you press refresh, so you can edit a
-lesson and see the change straight away. Errors name the file and line.
+The folder is named after the pack's `id`.
 
-A lesson is a playbook with teaching steps: the playbook parser reads it
-too, so lessons also show on the Learn shelf of Playbooks. The official
-packs live in the public playbooks repository under `lessons/`, and the app
-picks up changes there without an update.
-
-## README.md: the pack
+## README.md: the outline
 
 ```markdown
 ---
@@ -202,7 +272,7 @@ what the transcript shows. `Judge:` needs the practice chat, so not in
 
 Lesson tools exist only in the lesson and reach nothing of the learner's.
 Keep files under 20K characters each: small models read them whole.
-`lessons/explorer-6.5.md` is a full example.
+`books/learn-ai/lessons/explorer-6.5.md` is a full example.
 
 ## Rules that make a good lesson
 

@@ -1,5 +1,5 @@
 ---
-# A lesson pack. See ../FORMAT.md.
+# A lesson pack. See FORMAT.md at the repository root.
 format: 1
 id: learn-ai
 author: Switchboard

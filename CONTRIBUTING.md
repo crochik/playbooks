@@ -1,32 +1,45 @@
 # Contributing
 
-Anyone can add a playbook or a lesson pack, or improve one that is here.
+Anyone can add a book, a playbook or a lesson, or improve one that is here.
 Everything is plain markdown, so you need no code, only AI Switchboard on a
 computer (Mac, Windows or Linux) to try what you write.
 
 ## How it works
 
 1. Fork this repository and clone your fork.
-2. Write or change a playbook or a lesson pack, and try it in Switchboard
+2. Write or change a book, a playbook or a lesson, and try it in Switchboard
    (below).
 3. Open a pull request against `main`. A quick check looks at file names,
-   sizes and each pack's shape, and its log names any problem. Fix those and
-   push again.
-4. A maintainer then runs the app's full checks (that every step was read and
-   every lesson parses), and tells you on the pull request if anything needs
-   changing. Once it is merged, they regenerate `index.json`. Don't edit it
-   by hand. New and changed items reach the app when `main` is published to
-   the `stable` branch.
+   sizes, links and each book's shape, and its log names any problem. Fix
+   those and push again.
+4. A maintainer then runs the app's full checks (that every step was read,
+   every lesson parses and every link points at a file in the book), and
+   tells you on the pull request if anything needs changing. Once it is
+   merged, they regenerate `index.json`. Don't edit it by hand. New and
+   changed items reach the app when `main` is published to the `stable`
+   branch.
+
+## A book
+
+Everything is in a book: a folder, `books/<book-id>/`, with a `COVER.md`,
+an optional `INDEX.md`, and the playbooks, lessons and files it holds.
+[FORMAT.md](FORMAT.md) describes it. Add to a book that fits, or start a new
+one with its own cover. Put your name in the cover's `author:`; it is shown
+with the book.
+
+Links in any of its markdown open the book's playbooks, lessons and files,
+or a web page. Pictures come only from the book's own files.
 
 ## A playbook
 
-A playbook is one file, `playbooks/<name>.md`, and the `<name>.lock` the app
-writes beside it. Look at the ones here for the format; the app's editor
-also explains each step as you write.
+A playbook is `books/<book>/playbooks/<name>.md`, and the `<name>.lock` the
+app writes beside it. Look at the ones here for the format; the app's
+editor also explains each step as you write.
 
 1. In Switchboard, open **Playbooks**, choose **Open folder** and pick the
-   `playbooks/` folder of your clone.
-2. Write a new playbook there, or open one to change it.
+   `books/` folder of your clone. Each book shows with its cover.
+2. Open a book and write a new playbook in its `playbooks/` folder, or open
+   one to change it.
 3. Press **Prepare**. A model reads each step once and the app saves how it
    read them in `<name>.lock`. Use a strong model for this: every later run
    follows the lock, even on a small model.
@@ -40,31 +53,33 @@ Rules the checks apply:
   against the tools it has there.
 - No errors from the app's checks. Warnings are shown but don't fail.
 
-## A lesson pack
+## Lessons
 
-A pack is a folder, `lessons/<pack-id>/`, with a `README.md` that lists its
-lessons, the lessons under `lessons/`, and any `files/` they work on.
-[`lessons/FORMAT.md`](lessons/FORMAT.md) describes the format.
+A book with lessons is a lesson pack: a `README.md` that lists its lessons,
+the lessons under `lessons/`, and any `files/` they work on.
 
 1. In Switchboard, open **Learn**, then **Lesson store**, choose **Open a
-   folder…** and pick your pack's folder.
+   folder…** and pick your book's folder.
 2. The app reads the folder again each time you come back to Learn or press
    refresh, so you can edit a lesson and see the change straight away. Errors
    name the file and line.
-3. Put your name in the pack's `author:`. It is shown with the pack.
 
 Rules the checks apply:
 
-- The folder is named after the pack's `id`.
+- The folder is named after the pack's `id` (in the `README.md`).
 - Every lesson has `path:` and `unit:` in its front matter and no errors.
-- File names are letters, digits, dots and dashes, and each file is at most
-  256 KB.
 - Lessons say what model they need, and work on a free local model unless
   they say otherwise (`runs_on`). Say plainly what stays on the device and
   what goes to a cloud service.
 
 To add lessons to a pack that is already here, add them to its `README.md`
 and its `lessons/` folder, in the same pull request.
+
+## Every file
+
+- Names are letters, digits, dots and dashes.
+- A file is at most 1 MB, and a lesson's text at most 256 KB.
+- Every link to the book's own files points at a file that is there.
 
 ## Licence
 
