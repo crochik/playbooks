@@ -49,6 +49,8 @@ title: Everyday playbooks
 author: Your name
 tags: [writing, decisions]
 image: files/cover.png        # optional
+color: teal                   # optional: or #336699
+icon: school                  # optional
 description: One sentence for lists.   # optional: else the first paragraph
 ---
 # Everyday playbooks
@@ -60,6 +62,15 @@ The app keeps only some books on the device; the rest are listed by their
 cover until someone gets them. So the cover, its `description` and its
 `tags` are what people search and filter by. A value with `: ` in it needs
 quotes (`description: "Two parts: this and that."`).
+
+Without an `image`, the app draws a cover: a coloured board with the
+book's icon, title and, when a tag says `beginner`, `intermediate` or
+`advanced`, its level. `color` and `icon` choose them; leave them out and
+the app picks from the tags, so books of one series match. Colours: red,
+pink, purple, indigo, blue, teal, green, olive, amber, orange, brown,
+slate, or `#rrggbb`. Icons: book, school, code, edit, hub, lightbulb,
+checklist, mail, calendar, science, psychology, build, chat, palette,
+travel, food, home, work, money, health, music, garden, sparkle.
 
 ## INDEX.md
 
