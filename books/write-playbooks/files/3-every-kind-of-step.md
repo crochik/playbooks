@@ -41,10 +41,10 @@ Answer:
 
 The fields are described the same way as **Asks for** (chapter 2), so
 `yes or no`, `a, b or c`, `whole number` and `a list of …` all work, and
-the app makes sure the answer has that shape. Keep the description to the
-type alone (`yes or no`, not `yes or no: is it at home?`) and put the
-question in the prose above: a description that adds words becomes plain
-text. A field list is the single
+the app makes sure the answer has that shape. A yes-or-no field can carry
+its question after a colon (`yes or no: is it at home?`), and so can a
+choice that starts with `one of`. Other words after the type turn the field
+into plain text, so put those in the prose above. A field list is the single
 most useful habit in a playbook: it turns "some text" into values you can
 loop over, filter, check and show as a table. A step with fields gives
 back a value per field: here, **ingredients**.

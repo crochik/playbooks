@@ -35,6 +35,25 @@ model:
 It is a floor: a stronger model is fine. Without it any model does.
 Chapter 5 of Write your own playbooks explains each field.
 
+A step can be answered by a **decision model** (Jev and others like it),
+which only picks from fixed answers and says how sure it is. Ask for one
+with `Needs: a decision model`, and give the step only fields of these
+kinds, each with its question after the type:
+
+```markdown
+- higher: yes or no: will the price be higher in 30 days?
+- signal: one of bullish, neutral or bearish: what does the news suggest?
+- evidence: a scale of thin, partial, strong: how much is there?
+```
+
+Each field also sets `**higher confidence**`, such as `62%`. A step with any
+free-text field goes to the chat model instead. `Show me:` with text under
+it shows that text as a page, names filled in, with no model involved, and a
+part of a tool's result goes by the step's name and then its own
+(`**price summary last**`). A playbook that uses any of this is **format 2**:
+apps from before December 2026 leave its book out of the list. See
+[Research a stock](books/research-a-stock/INDEX.md) for all of it at work.
+
 A book can hold playbooks, lessons or both. The folder name is the book's
 id: lower case letters, digits, dots and dashes.
 
