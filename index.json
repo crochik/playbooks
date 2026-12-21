@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-21T01:58:00.308359Z",
+  "generated": "2026-12-21T14:35:47.424539Z",
   "playbooks": [],
   "packs": [
     {
@@ -221,6 +221,36 @@
         "lessons/switchboard-4.1.md": "sha256:ee45684257b68fd08bf90cab471154e66c82843b8ea3e0d868469e2c9f705852",
         "lessons/switchboard-4.2.md": "sha256:c0559dc0e0e3533019746e76967236ac56300cb0c6d8ca603195a46039d98b52",
         "lessons/switchboard-4.3.md": "sha256:65660623ab7ecc7cefa6c03cb5c83af28d0e7289705d875841df30f7fcfbd16a"
+      }
+    },
+    {
+      "id": "write-playbooks",
+      "title": "Write your own playbooks",
+      "description": "Two lessons on the idea behind playbooks, and on writing one with the editor's AI chat.",
+      "format": 1,
+      "folder": "books/write-playbooks",
+      "files": {
+        "COVER.md": "sha256:3810a3535d86a1d303fa5cdef449fb2fd6cedb7ecd25f78f4f7fb3192d50b8c5",
+        "INDEX.md": "sha256:244bc68fdcc9aba18d25b0c667e0753321ef98c8c51c438f95b4b7e70fbf5900",
+        "README.md": "sha256:b3f31a2d48d9691b31d61502e4599306ef13167c03c058ca49bf9090b492fe76",
+        "files/1-think-in-steps.md": "sha256:2f81bb302c751c98ec685a03924460b1b60018c85de0b15b0ed48f35d1ab922e",
+        "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
+        "files/3-every-kind-of-step.md": "sha256:8011539f256e1b3f7e5771bfe2c2e354f03f9da67fbc95cfde1f0b64ebc2fc8d",
+        "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
+        "files/5-tools-and-needs.md": "sha256:314788b4699ddbc9891d2f23d53f07c81369f29c1cbd24f940276a8aec7da3de",
+        "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
+        "files/7-write-a-lesson.md": "sha256:285356469a0be5b6fb0d3c1bde68f88a0e71bf3f667e613b89d600c8cf0bd89a",
+        "files/8-books-and-ai.md": "sha256:92628b1519315462e37842b342426f2506d7818f0c35ad5b2d50764e26a005ce",
+        "lessons/switchboard-6.1.md": "sha256:ab22cdc3a083a9699d713660d506754188abc5540f0ea990ae73901a0947b3f4",
+        "lessons/switchboard-6.2.md": "sha256:31dfd13c31344f41bd5ca35c9f05b416a417224d4f66219232a36c27023a6520",
+        "playbooks/headline-writer.lock": "sha256:f6a8616652f53f5a54334b2751f0e4b61ba191c1fbfbd701230de3bf079493cb",
+        "playbooks/headline-writer.md": "sha256:7e7071348620189abbb85242e8c734275082b70958979cead28f38ffada84b4f",
+        "playbooks/review-a-playbook.lock": "sha256:ea179d7e538d9bc67b6a567ac561600bcf595322b2cdd53a7fd2b2e22ec1967e",
+        "playbooks/review-a-playbook.md": "sha256:252e603705c71a2546934674a80cbfce8f790d30335859f9fbdb613e9bd6d573",
+        "playbooks/shopping-list.lock": "sha256:2d4288a6458fb21a7dd1c02d21a1a9f94112999f33bd753f69eee66aaba35f94",
+        "playbooks/shopping-list.md": "sha256:ce71ddc4db9069d47c2aa27400ab956ea81a26210422391d9bfedbec93d23271",
+        "playbooks/thank-you-note.lock": "sha256:3041907b96598b437b4d48efb6e2f3401d81e1abb09bbe51171607a8071fc18d",
+        "playbooks/thank-you-note.md": "sha256:ac7e4ad98627a5b6b46fa919023b9b3bf07981c0ae3b28db415a670bf832f92d"
       }
     }
   ],
@@ -531,6 +561,44 @@
         "lessons/switchboard-4.1.md": "sha256:ee45684257b68fd08bf90cab471154e66c82843b8ea3e0d868469e2c9f705852",
         "lessons/switchboard-4.2.md": "sha256:c0559dc0e0e3533019746e76967236ac56300cb0c6d8ca603195a46039d98b52",
         "lessons/switchboard-4.3.md": "sha256:65660623ab7ecc7cefa6c03cb5c83af28d0e7289705d875841df30f7fcfbd16a"
+      }
+    },
+    {
+      "id": "write-playbooks",
+      "title": "Write your own playbooks",
+      "description": "A hands-on guide to writing playbooks and lessons: how to think in steps, every kind of step, checks, tools, books, and drafting with AI.",
+      "author": "Switchboard",
+      "tags": [
+        "authoring",
+        "playbooks",
+        "lessons",
+        "how-to",
+        "writing"
+      ],
+      "format": 1,
+      "folder": "books/write-playbooks",
+      "files": {
+        "COVER.md": "sha256:3810a3535d86a1d303fa5cdef449fb2fd6cedb7ecd25f78f4f7fb3192d50b8c5",
+        "INDEX.md": "sha256:244bc68fdcc9aba18d25b0c667e0753321ef98c8c51c438f95b4b7e70fbf5900",
+        "README.md": "sha256:b3f31a2d48d9691b31d61502e4599306ef13167c03c058ca49bf9090b492fe76",
+        "files/1-think-in-steps.md": "sha256:2f81bb302c751c98ec685a03924460b1b60018c85de0b15b0ed48f35d1ab922e",
+        "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
+        "files/3-every-kind-of-step.md": "sha256:8011539f256e1b3f7e5771bfe2c2e354f03f9da67fbc95cfde1f0b64ebc2fc8d",
+        "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
+        "files/5-tools-and-needs.md": "sha256:314788b4699ddbc9891d2f23d53f07c81369f29c1cbd24f940276a8aec7da3de",
+        "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
+        "files/7-write-a-lesson.md": "sha256:285356469a0be5b6fb0d3c1bde68f88a0e71bf3f667e613b89d600c8cf0bd89a",
+        "files/8-books-and-ai.md": "sha256:92628b1519315462e37842b342426f2506d7818f0c35ad5b2d50764e26a005ce",
+        "lessons/switchboard-6.1.md": "sha256:ab22cdc3a083a9699d713660d506754188abc5540f0ea990ae73901a0947b3f4",
+        "lessons/switchboard-6.2.md": "sha256:31dfd13c31344f41bd5ca35c9f05b416a417224d4f66219232a36c27023a6520",
+        "playbooks/headline-writer.lock": "sha256:f6a8616652f53f5a54334b2751f0e4b61ba191c1fbfbd701230de3bf079493cb",
+        "playbooks/headline-writer.md": "sha256:7e7071348620189abbb85242e8c734275082b70958979cead28f38ffada84b4f",
+        "playbooks/review-a-playbook.lock": "sha256:ea179d7e538d9bc67b6a567ac561600bcf595322b2cdd53a7fd2b2e22ec1967e",
+        "playbooks/review-a-playbook.md": "sha256:252e603705c71a2546934674a80cbfce8f790d30335859f9fbdb613e9bd6d573",
+        "playbooks/shopping-list.lock": "sha256:2d4288a6458fb21a7dd1c02d21a1a9f94112999f33bd753f69eee66aaba35f94",
+        "playbooks/shopping-list.md": "sha256:ce71ddc4db9069d47c2aa27400ab956ea81a26210422391d9bfedbec93d23271",
+        "playbooks/thank-you-note.lock": "sha256:3041907b96598b437b4d48efb6e2f3401d81e1abb09bbe51171607a8071fc18d",
+        "playbooks/thank-you-note.md": "sha256:ac7e4ad98627a5b6b46fa919023b9b3bf07981c0ae3b28db415a670bf832f92d"
       }
     }
   ]

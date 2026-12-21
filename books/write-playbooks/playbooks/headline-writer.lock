@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "steps": {
+    "headlines": {
+      "hash": "f66e8c1dd8d52971",
+      "kind": "write",
+      "readAs": "The model answers headlines",
+      "pinned": true
+    },
+    "pick": {
+      "hash": "210f9b999135bcf3",
+      "kind": "write",
+      "readAs": "The model answers best, why",
+      "pinned": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "steps": {
+    "ingredients": {
+      "hash": "038762a8eb640769",
+      "kind": "write",
+      "readAs": "The model answers ingredients",
+      "pinned": true
+    },
+    "sort": {
+      "hash": "b92ece04b32625ca",
+      "kind": "write",
+      "readAs": "The model answers item, aisle, at home",
+      "pinned": true
+    }
+  }
+}
