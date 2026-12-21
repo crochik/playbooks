@@ -135,6 +135,12 @@ The unit's goal in one sentence.
 - `model.cloud`: `optional` (lessons run on a free local model) or
   `recommended`. The learner always chooses; the app asks before anything
   costs money.
+- `moved_from` (optional): the id of a pack, or a list of ids, that these
+  lessons used to be in. When a lesson moves to another pack, the learner's
+  finished lessons move with it: a lesson keeps its path and number.
+- One book per audience and level reads best (`learn-ai-beginner`,
+  `learn-ai-intermediate`, …): each builds on the one before, and its cover
+  and index say which book comes before and after.
 
 ## A lesson
 
@@ -272,7 +278,7 @@ what the transcript shows. `Judge:` needs the practice chat, so not in
 
 Lesson tools exist only in the lesson and reach nothing of the learner's.
 Keep files under 20K characters each: small models read them whole.
-`books/learn-ai/lessons/explorer-6.5.md` is a full example.
+`books/learn-ai-intermediate/lessons/explorer-6.5.md` is a full example.
 
 ## Rules that make a good lesson
 
