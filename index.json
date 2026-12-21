@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-21T15:18:33.788542Z",
+  "generated": "2026-12-21T18:37:13.502650Z",
   "playbooks": [],
   "packs": [
     {
@@ -237,10 +237,10 @@
         "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
         "files/3-every-kind-of-step.md": "sha256:8011539f256e1b3f7e5771bfe2c2e354f03f9da67fbc95cfde1f0b64ebc2fc8d",
         "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
-        "files/5-tools-and-needs.md": "sha256:314788b4699ddbc9891d2f23d53f07c81369f29c1cbd24f940276a8aec7da3de",
+        "files/5-tools-and-needs.md": "sha256:39c26f700fddd341db5c926e84e93e39125393fed694199d42683b4b0fe885c6",
         "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
         "files/7-write-a-lesson.md": "sha256:285356469a0be5b6fb0d3c1bde68f88a0e71bf3f667e613b89d600c8cf0bd89a",
-        "files/8-books-and-ai.md": "sha256:ad4e8c1f1cf61bf817c104c74eda2c84964fa0f7ee5eab1685f95a193a530904",
+        "files/8-books-and-ai.md": "sha256:ec9cb196eaf494c31680d9b86788289f63ed7f2071a2551d5899e3ccf6174ae1",
         "lessons/switchboard-6.1.md": "sha256:ab22cdc3a083a9699d713660d506754188abc5540f0ea990ae73901a0947b3f4",
         "lessons/switchboard-6.2.md": "sha256:c711dfa5764185e52e5f4bfe5f6d97476d8a195a4a1893ed15f295b4afde3dd0",
         "playbooks/headline-writer.lock": "sha256:f6a8616652f53f5a54334b2751f0e4b61ba191c1fbfbd701230de3bf079493cb",
@@ -585,10 +585,10 @@
         "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
         "files/3-every-kind-of-step.md": "sha256:8011539f256e1b3f7e5771bfe2c2e354f03f9da67fbc95cfde1f0b64ebc2fc8d",
         "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
-        "files/5-tools-and-needs.md": "sha256:314788b4699ddbc9891d2f23d53f07c81369f29c1cbd24f940276a8aec7da3de",
+        "files/5-tools-and-needs.md": "sha256:39c26f700fddd341db5c926e84e93e39125393fed694199d42683b4b0fe885c6",
         "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
         "files/7-write-a-lesson.md": "sha256:285356469a0be5b6fb0d3c1bde68f88a0e71bf3f667e613b89d600c8cf0bd89a",
-        "files/8-books-and-ai.md": "sha256:ad4e8c1f1cf61bf817c104c74eda2c84964fa0f7ee5eab1685f95a193a530904",
+        "files/8-books-and-ai.md": "sha256:ec9cb196eaf494c31680d9b86788289f63ed7f2071a2551d5899e3ccf6174ae1",
         "lessons/switchboard-6.1.md": "sha256:ab22cdc3a083a9699d713660d506754188abc5540f0ea990ae73901a0947b3f4",
         "lessons/switchboard-6.2.md": "sha256:c711dfa5764185e52e5f4bfe5f6d97476d8a195a4a1893ed15f295b4afde3dd0",
         "playbooks/headline-writer.lock": "sha256:f6a8616652f53f5a54334b2751f0e4b61ba191c1fbfbd701230de3bf079493cb",

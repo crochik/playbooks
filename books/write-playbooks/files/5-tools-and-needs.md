@@ -84,6 +84,40 @@ else's may be different servers with different tool names.
 with the step's text as the explanation. Use it in guided playbooks for
 people new to the app.
 
+## The model it runs on
+
+*A model* in `Needs:` takes any model. When a playbook needs more of its
+model, say so in front matter at the top of the file, the same way
+lessons do:
+
+```markdown
+---
+model:
+  requires: { tools: basic, context: 8K }
+  suggest: [Gemma 4 E2B]
+  cloud: optional
+---
+# Find the emails
+```
+
+- `tools`: `none` (default), `basic` (calls a tool when told which) or
+  `good` (picks among many and chains them).
+- `context`: the window it needs, `4K` to `128K`. Long inputs (a whole
+  email thread, a long recipe) need more.
+- `thinking: true` and `vision: true` when a step needs a model that
+  reasons first, or reads pictures.
+- `suggest:` models to offer when the person has none that fits, best
+  first. `cloud: recommended` says a cloud model does it better.
+- `only: <model>` pins one model, like `Needs: only <model>`. Use it only
+  when the readings were checked on that one model.
+
+It is a floor: a stronger model is always fine. Aim it low. The point of
+a playbook is that a small model on the person's own device can follow
+it, so ask for what the steps really need, and if a step only works on a
+big model, split it (chapter 6) before you raise the floor. When the
+person's model falls short, the app offers one that fits instead of
+starting a run that will stumble.
+
 ## Files and drives
 
 - `Files › list`, `read` and `write` work on **drives**: folders the

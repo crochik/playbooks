@@ -19,6 +19,22 @@ books/my-book/
   files/            anything the pages link to: notes, examples, pictures
 ```
 
+A playbook says the least its model needs in front matter, the same
+`requires:` lessons use (below), so one written on a cloud model can say
+it runs on a small one:
+
+```markdown
+---
+model:
+  requires: { tools: basic, context: 8K }   # tools: none | basic | good; thinking, vision: true; only: <model>
+  suggest: [Gemma 4 E2B]                     # offered when nothing they have fits
+  cloud: optional                            # or recommended
+---
+```
+
+It is a floor: a stronger model is fine. Without it any model does.
+Chapter 5 of Write your own playbooks explains each field.
+
 A book can hold playbooks, lessons or both. The folder name is the book's
 id: lower case letters, digits, dots and dashes.
 
