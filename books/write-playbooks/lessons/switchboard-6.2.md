@@ -29,7 +29,9 @@ What do you get?
 Open: playbook.ai
 Wait for: nothing
 
-A new playbook opens with the AI chat beside it. Describe a job you do
+A new playbook opens with the AI chat beside it. The chat writes on your
+strongest model (a cloud one, if you have one); Run will test on a model
+on this computer. Describe a job you do
 every week in a sentence or two, such as "Turn a recipe into a shopping
 list grouped by aisle, leaving out what I have at home." Send it, and
 watch the draft appear in the source.
@@ -50,7 +52,8 @@ editor; **Undo** in the chat puts the previous version back.
 ## Try it
 Wait for: nothing
 
-Press **Prepare**, then **Run**. Save it when you like it (Cmd or Ctrl +
+Press **Prepare**, then **Run**: the Run tab's **Test on** shows the
+model it runs on. Save it when you like it (Cmd or Ctrl +
 S). It's yours now: in your library, in the palette as *Run …*, and a
 tool your chats can call.
 

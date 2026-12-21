@@ -102,6 +102,22 @@ the playbook you have open:
   them to you, and fixes what it can.
 - **On a lesson**, it knows the lesson format too.
 
+### Two models: one writes, one runs
+
+The chat is the **writer**. It starts on a cloud model when you have one,
+and **Prepare** reads the steps with it too: a strong model writes the
+steps and readings once. **Run** has its own **Test on** model, which
+starts on a model on your computer, because that's what the playbook is
+for: a small, free model following steps a strong one wrote. If a draft
+only works on the writer, a step is doing too much.
+
+### Servers are requirements
+
+Above the chat are your MCP servers. Pick the ones the playbook should
+call: each goes into its `Needs:` line, which is what asks someone running
+it to set that server up, and the chat gets its exact tools. **Add
+server** connects one you don't have yet.
+
 ### Asks that work
 
 - *"A playbook that takes pasted meeting notes and gives me a table of
