@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-21T18:37:13.502650Z",
+  "generated": "2026-12-21T21:16:59.578082Z",
   "playbooks": [],
   "packs": [
     {
@@ -599,6 +599,16 @@
         "playbooks/shopping-list.md": "sha256:ce71ddc4db9069d47c2aa27400ab956ea81a26210422391d9bfedbec93d23271",
         "playbooks/thank-you-note.lock": "sha256:3041907b96598b437b4d48efb6e2f3401d81e1abb09bbe51171607a8071fc18d",
         "playbooks/thank-you-note.md": "sha256:ac7e4ad98627a5b6b46fa919023b9b3bf07981c0ae3b28db415a670bf832f92d"
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "switchboard",
+      "name": "Switchboard",
+      "files": {
+        "AUTHOR.md": "sha256:a08da2aca7cf94b2b23a69e4b1deac10c20995a577a1def007d9bcd448b1d868",
+        "avatar.png": "sha256:b859957fb9683cd0f29000dedf508b0e401aa0772e93b71276774aece3a3e17a"
       }
     }
   ]

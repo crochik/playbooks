@@ -49,6 +49,8 @@ title: Everyday playbooks
 author: Your name
 tags: [writing, decisions]
 image: files/cover.png        # optional
+color: teal                   # optional: or #336699
+icon: school                  # optional
 description: One sentence for lists.   # optional: else the first paragraph
 ---
 # Everyday playbooks
@@ -60,6 +62,45 @@ The app keeps only some books on the device; the rest are listed by their
 cover until someone gets them. So the cover, its `description` and its
 `tags` are what people search and filter by. A value with `: ` in it needs
 quotes (`description: "Two parts: this and that."`).
+
+Without an `image`, the app draws a cover: a coloured board with the
+book's icon, title and, when a tag says `beginner`, `intermediate` or
+`advanced`, its level. `color` and `icon` choose them; leave them out and
+the app picks from the tags, so books of one series match. Colours: red,
+pink, purple, indigo, blue, teal, green, olive, amber, orange, brown,
+slate, or `#rrggbb`. Icons: book, school, code, edit, hub, lightbulb,
+checklist, mail, calendar, science, psychology, build, chat, palette,
+travel, food, home, work, money, health, music, garden, sparkle.
+
+## Authors
+
+A book's `author:` can have a page of its own: `authors/<id>/AUTHOR.md`,
+with a picture beside it. People can filter books by author and open the
+page to see who they are, their links and all their books.
+
+```
+authors/ana-lima/
+  AUTHOR.md         who they are
+  avatar.png        optional: their picture (1 MB at most)
+```
+
+```markdown
+---
+name: Ana Lima                 # what books put in author:
+image: avatar.png              # optional
+links:                         # optional
+  website: https://ana.example
+  github: analima              # a handle or an https:// address
+  bluesky: ana.bsky.social
+---
+A few lines about Ana: what the books are about and why.
+```
+
+A book matches an author when its `author:` is the author's `name` or
+folder id, case ignored. Links take an `https://` address, or a handle
+for github, x, bluesky, mastodon (`user@host`), linkedin, youtube,
+instagram and threads; `email:` takes an address. Any other key is a
+website with that label.
 
 ## INDEX.md
 
