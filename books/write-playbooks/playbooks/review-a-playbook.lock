@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "steps": {
+    "steps": {
+      "hash": "9c48a77a7cee5838",
+      "kind": "write",
+      "readAs": "The model answers steps",
+      "pinned": true
+    },
+    "review": {
+      "hash": "aa34f6f342479445",
+      "kind": "write",
+      "readAs": "The model answers step, one job, clear result, advice",
+      "pinned": true
+    },
+    "whole": {
+      "hash": "079d8c59e8f85726",
+      "kind": "write",
+      "readAs": "The model answers asks first, capped, ends with a result, summary",
+      "pinned": true
+    }
+  }
+}

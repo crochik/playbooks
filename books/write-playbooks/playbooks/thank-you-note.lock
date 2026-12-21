@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "steps": {
+    "draft": {
+      "hash": "b6e3843a251de82f",
+      "kind": "write",
+      "readAs": "The model writes this",
+      "pinned": true
+    }
+  }
+}

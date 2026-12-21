@@ -4,6 +4,10 @@ Anyone can add a book, a playbook or a lesson, or improve one that is here.
 Everything is plain markdown, so you need no code, only AI Switchboard on a
 computer (Mac, Windows or Linux) to try what you write.
 
+New to writing them? The book [Write your own playbooks](books/write-playbooks/INDEX.md)
+is a hands-on guide to both, with worked examples you can run, and the
+playbook editor has an AI chat that drafts and revises them with you.
+
 ## How it works
 
 1. Fork this repository and clone your fork.

@@ -6,6 +6,10 @@ lessons it holds, with any files they link to. A person can edit it in any
 editor, and a language model can write it from this page. A book never
 contains code; the app decides what each step does.
 
+This page is the reference. For how to write a good playbook or lesson,
+step by step with worked examples, read the book
+[Write your own playbooks](books/write-playbooks/INDEX.md).
+
 ```
 books/my-book/
   COVER.md          what the book is, shown before it is opened
