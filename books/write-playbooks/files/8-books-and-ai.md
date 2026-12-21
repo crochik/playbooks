@@ -111,6 +111,11 @@ starts on a model on your computer, because that's what the playbook is
 for: a small, free model following steps a strong one wrote. If a draft
 only works on the writer, a step is doing too much.
 
+The chat knows which models your app has, on your computer or in the
+cloud, and writes the playbook's `model:` front matter (chapter 5) for
+the smallest one it expects to follow the steps. Test on starts on a
+model that meets it, and the picker marks the ones that don't.
+
 ### Servers are requirements
 
 Above the chat are your MCP servers. Pick the ones the playbook should
