@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-21T21:16:59.578082Z",
+  "generated": "2026-12-21T23:34:24.147384Z",
   "playbooks": [],
   "packs": [
     {
@@ -235,7 +235,7 @@
         "README.md": "sha256:b3f31a2d48d9691b31d61502e4599306ef13167c03c058ca49bf9090b492fe76",
         "files/1-think-in-steps.md": "sha256:2f81bb302c751c98ec685a03924460b1b60018c85de0b15b0ed48f35d1ab922e",
         "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
-        "files/3-every-kind-of-step.md": "sha256:8011539f256e1b3f7e5771bfe2c2e354f03f9da67fbc95cfde1f0b64ebc2fc8d",
+        "files/3-every-kind-of-step.md": "sha256:d150e29ff61516fd21e7f71414e18f15dab7410977611d8a44c60c1ff741cc7c",
         "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
         "files/5-tools-and-needs.md": "sha256:39c26f700fddd341db5c926e84e93e39125393fed694199d42683b4b0fe885c6",
         "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
@@ -564,6 +564,27 @@
       }
     },
     {
+      "id": "research-a-stock",
+      "title": "Research a stock",
+      "description": "Type a ticker and get its price summary, the month's news, and a decision model's reading of both, with how sure it is.",
+      "author": "Switchboard",
+      "tags": [
+        "money",
+        "research",
+        "decisions"
+      ],
+      "color": "green",
+      "icon": "money",
+      "format": 2,
+      "folder": "books/research-a-stock",
+      "files": {
+        "COVER.md": "sha256:746d3d3024664c217d7285d34124acd286e77daeabff75ebb5eee33599f4a98e",
+        "INDEX.md": "sha256:a5e419efceb8729fada68f60944401e9894a5c8ea3b80719f70cb1c913240dc4",
+        "playbooks/research-a-stock.lock": "sha256:c24bd4d16cc42e46fca3b3a4b4bbb7a98a408398bc397348fa4b3da2fe886714",
+        "playbooks/research-a-stock.md": "sha256:315717001519684603e5b6a9b43674dda29047edddd4ddc3da7cae6c931d5fca"
+      }
+    },
+    {
       "id": "write-playbooks",
       "title": "Write your own playbooks",
       "description": "A hands-on guide to writing playbooks and lessons: how to think in steps, every kind of step, checks, tools, books, and drafting with AI.",
@@ -583,7 +604,7 @@
         "README.md": "sha256:b3f31a2d48d9691b31d61502e4599306ef13167c03c058ca49bf9090b492fe76",
         "files/1-think-in-steps.md": "sha256:2f81bb302c751c98ec685a03924460b1b60018c85de0b15b0ed48f35d1ab922e",
         "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
-        "files/3-every-kind-of-step.md": "sha256:8011539f256e1b3f7e5771bfe2c2e354f03f9da67fbc95cfde1f0b64ebc2fc8d",
+        "files/3-every-kind-of-step.md": "sha256:d150e29ff61516fd21e7f71414e18f15dab7410977611d8a44c60c1ff741cc7c",
         "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
         "files/5-tools-and-needs.md": "sha256:39c26f700fddd341db5c926e84e93e39125393fed694199d42683b4b0fe885c6",
         "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",

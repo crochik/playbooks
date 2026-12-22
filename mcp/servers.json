@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "categories": [
     {"id": "web-search", "name": "Web search", "description": "Search the web and read pages."},
     {"id": "docs", "name": "Docs", "description": "Up-to-date documentation and references, mostly free without an account."},
@@ -49,6 +49,20 @@
       "pricing": "freePlan",
       "website": "https://tavily.com",
       "docs": "https://docs.tavily.com/documentation/mcp"
+    },
+    {
+      "id": "valyu",
+      "name": "Valyu",
+      "publisher": "valyu.ai",
+      "description": "Search the web, news, research papers and market data such as stock prices.",
+      "categories": ["web-search"],
+      "url": "https://mcp.valyu.ai/mcp",
+      "access": ["key"],
+      "key": {"url": "https://platform.valyu.ai"},
+      "pricing": "freePlan",
+      "website": "https://www.valyu.ai",
+      "docs": "https://docs.valyu.ai/integrations/mcp-server",
+      "note": "Free monthly credits cover web search and research papers. After a new account's first month, stock prices and other specialist data need a paid plan."
     },
     {
       "id": "jina",

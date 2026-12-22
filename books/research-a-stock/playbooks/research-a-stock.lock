@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "steps": {
+    "reading": {
+      "hash": "4c4990eb70ac6b9c",
+      "kind": "write",
+      "readAs": "The model answers evidence quality, price signal, company signal, industry signal, analyst signal, economy signal, higher, overall view",
+      "pinned": true
+    }
+  }
+}
