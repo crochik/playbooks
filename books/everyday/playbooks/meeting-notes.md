@@ -9,7 +9,8 @@ Ask me for:
 
 ## Find the items
 Read these meeting notes and list every action item: something a person
-agreed to do. Write each as one short sentence.
+agreed to do. Write each as one short sentence that keeps who does it, and
+by when if the notes say so.
 
 **notes**
 
@@ -17,12 +18,16 @@ decide:
 - items: a list of the action items, one sentence each
 
 ## Details
-For each of the **items**, decide:
-- owner: who agreed to do it, or "nobody yet"
-- due: when it is due, as written in the notes, or "not set"
-- item: the action item, as one short sentence
+For each of the **items**, decide who does it and when it is due.
 
-Use **meeting date** to turn words like "Friday" into a date.
+The meeting was on **meeting date**. A weekday is the first one
+after the meeting: look its date up there.
+
+Answer:
+- owner: the person who does it, or "nobody yet"
+- item: what they will do, in the item's own words
+- when: the item's own words for when, such as "by Monday", or "not said"
+- due: the date for those words, such as 2026-01-31, or "not set" when it is not said
 
 ## Nothing found
 If there are no **items**, stop.

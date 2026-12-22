@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-21T23:34:24.147384Z",
+  "generated": "2026-12-22T18:53:18.849476Z",
   "playbooks": [],
   "packs": [
     {
@@ -367,8 +367,8 @@
         "playbooks/email-triage.md": "sha256:8ab04630c2cc18a83334fb6cac4a82f7ebad729fd09a56f15b47b03bae0b54e7",
         "playbooks/inbox-digest.lock": "sha256:6091733bdbb6af3f22fcfd99985e8d19c0e65d25316156be78c4ad2efde6cab7",
         "playbooks/inbox-digest.md": "sha256:9dc69b486a32fc65d9f4299c18f493dac61cee1ba48de5a7c77b7b010ada7953",
-        "playbooks/meeting-notes.lock": "sha256:d7a2a103074e1e1bd017fa306fca8e4f611de45a49e91e06956ae0974a792efa",
-        "playbooks/meeting-notes.md": "sha256:98c4eef31e9ffbf13b67f66cdf778c2efbc9f97ea876856234e44302b5c89cc4",
+        "playbooks/meeting-notes.lock": "sha256:b271b8e18cdf5445d9c979a0aea2c6d37be9899b22003705b33b6de0e94b6be3",
+        "playbooks/meeting-notes.md": "sha256:506b3d191112d689a8adc043f8876c644041f9d7a69fc117104b7f77a86fcb1b",
         "playbooks/read-a-message.lock": "sha256:5c315d13082a35a277e8a122c1c82fad2361fc3a4c28159cce363cd03f3e44da",
         "playbooks/read-a-message.md": "sha256:b4abc6e4f5660b1d0ee602880fd5e3eed3b88ede1b4c24024da220b5c682e47b"
       }

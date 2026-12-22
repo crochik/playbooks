@@ -2,15 +2,15 @@
   "format": 1,
   "steps": {
     "find the items": {
-      "hash": "768d358706581266",
+      "hash": "5543fc84b9c6050b",
       "kind": "write",
       "readAs": "The model answers items",
       "pinned": true
     },
     "details": {
-      "hash": "5fd2eea1caacc614",
+      "hash": "e6b8ec5da6bf8e03",
       "kind": "write",
-      "readAs": "The model answers owner, due, item",
+      "readAs": "The model answers owner, item, when, due",
       "pinned": true
     }
   }
