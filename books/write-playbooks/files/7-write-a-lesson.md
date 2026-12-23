@@ -111,8 +111,9 @@ A lesson about the app itself runs in the app, with the guide docked
 beside it: add `runs_in: app`. A `Try it` can then open a screen with
 `Open:` (a command palette action, such as `playbook.ai` or
 `project.new`) and wait for what the learner does (`a model is added`,
-`a project is created`…). [Write a playbook with
-AI](../lessons/switchboard-6.2.md) is one.
+`a project is created`…). *Write a playbook with AI*, in the Get to know
+Switchboard 2 book that comes with Switchboard, is one. Other apps can't run
+these, so keep them for books about the app.
 
 ## Habits of good lessons
 

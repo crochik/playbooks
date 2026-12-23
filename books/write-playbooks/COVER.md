@@ -18,8 +18,8 @@ the book run as they are, so you can open one, read it beside the chapter
 and change it.
 
 **In this book:** eight short chapters, four worked playbooks (from three
-steps to a reviewer that checks other playbooks) and two lessons that teach
-the same ideas by doing.
+steps to a reviewer that checks other playbooks) and a lesson that teaches
+the core idea by doing.
 
 No code needed. Every example runs on a free model on your device. You
 need Switchboard on a computer to write, and a strong model helps once,

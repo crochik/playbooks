@@ -64,16 +64,17 @@ edit**, and change the copy.
   and it reviews each step against the rules in this book. Use it on your
   own. Chapter 6.
 
-## The lessons
+## The lesson
 
-Two lessons teach the core idea by doing it. Take them in Learn, and read
-their text (open them here) as worked examples of the lesson format for
+One lesson teaches the core idea by doing it. Take it in Learn, and read
+its text (open it here) as a worked example of the lesson format for
 chapter 7.
 
 - [Split a job into steps](lessons/switchboard-6.1.md): one long prompt
   against three small ones, on the same model.
-- [Write a playbook with AI](lessons/switchboard-6.2.md): draft one in
-  the editor with the AI chat, then read and run what it wrote.
+
+To practise drafting with the editor's AI chat, take *Write a playbook with
+AI* in Get to know Switchboard 2, the book that comes with Switchboard.
 
 ## What you'll need
 
