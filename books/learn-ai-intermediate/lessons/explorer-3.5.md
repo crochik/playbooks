@@ -30,8 +30,8 @@ Wait for: a reply
 Prompt: Remember that I'm vegetarian and I hate cilantro.
 
 Say: Remember that I'm vegetarian and I hate cilantro. The model asks to
-save a note: read it, then allow it. If it only says it will remember, ask
-it to save a note.
+save a note, maybe one for each: read what it wrote, then allow it. If it
+only says it will remember, ask it to save a note.
 
 ## Try it
 Wait for: a new chat

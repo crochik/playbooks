@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-23T22:28:12.791042Z",
+  "generated": "2026-12-23T22:37:47.123712Z",
   "playbooks": [],
   "packs": [
     {
@@ -144,7 +144,7 @@
         "lessons/explorer-2.6.md": "sha256:9cdbf838a678c36953e8f63b70803a0acf9f52f8040d6b2a48aa30153a9a9e5d",
         "lessons/explorer-3.3.md": "sha256:d00b4ad7d0035d29c8dd90d9c518885dc682182b2f8d725b6313b0453c3a9693",
         "lessons/explorer-3.4.md": "sha256:db039532acb2bd2dc25d2bb8073070955b07db9f2d33d2d68c7560ad08ee457c",
-        "lessons/explorer-3.5.md": "sha256:c57fed896fd022c8a14c5af1058dd4914ceb4268312f76a9f8084b32cec87078",
+        "lessons/explorer-3.5.md": "sha256:fcdf6fc85cca316aa5fa5622b2da61f428af0a20bda7a2356fa4dc11cc5b5fc0",
         "lessons/explorer-3.6.md": "sha256:17513418e237c070b8b2407f38e9bec4b05a0dc48f25e7025b6c1b5aa2c6a06b",
         "lessons/explorer-4.2.md": "sha256:39b8127fde4232194d807518488720cb853cb4f221863f2a56f3a474d81b5e4e",
         "lessons/explorer-4.3.md": "sha256:32f52592e7e5aad900ba5c4607b395e1228b9486316a72606c8b1000ab519f45",
@@ -398,7 +398,7 @@
         "lessons/explorer-2.6.md": "sha256:9cdbf838a678c36953e8f63b70803a0acf9f52f8040d6b2a48aa30153a9a9e5d",
         "lessons/explorer-3.3.md": "sha256:d00b4ad7d0035d29c8dd90d9c518885dc682182b2f8d725b6313b0453c3a9693",
         "lessons/explorer-3.4.md": "sha256:db039532acb2bd2dc25d2bb8073070955b07db9f2d33d2d68c7560ad08ee457c",
-        "lessons/explorer-3.5.md": "sha256:c57fed896fd022c8a14c5af1058dd4914ceb4268312f76a9f8084b32cec87078",
+        "lessons/explorer-3.5.md": "sha256:fcdf6fc85cca316aa5fa5622b2da61f428af0a20bda7a2356fa4dc11cc5b5fc0",
         "lessons/explorer-3.6.md": "sha256:17513418e237c070b8b2407f38e9bec4b05a0dc48f25e7025b6c1b5aa2c6a06b",
         "lessons/explorer-4.2.md": "sha256:39b8127fde4232194d807518488720cb853cb4f221863f2a56f3a474d81b5e4e",
         "lessons/explorer-4.3.md": "sha256:32f52592e7e5aad900ba5c4607b395e1228b9486316a72606c8b1000ab519f45",
