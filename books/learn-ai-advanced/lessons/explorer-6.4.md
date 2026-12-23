@@ -60,9 +60,9 @@ descriptions are longer than these, so a few servers can fill a small
 model's window.
 
 ## Read
-Switchboard handles this with tool search: when there are too many tools
+Apps like this one handle it with tool search: when there are too many tools
 for the model, it sends a short list of likely ones and a find_tools tool
-the model can use to look for the rest. Switchboard lesson 3.3 shows it.
+the model can use to look for the rest.
 
 ## Check
 You've connected five servers with 150 tools and use a small model on the

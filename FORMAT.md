@@ -281,8 +281,8 @@ code block (```` ```dart ````, ten lines or so) keep their shape in the guide.
 
 `## Try it` options, each on its own line straight under the heading:
 
-- `Wait for: a reply`, `2 replies`, `a new chat`, or `nothing` (the default:
-  Next is always on)
+- `Wait for: a reply`, `2 replies`, `a new chat`, `a file is sent`, or
+  `nothing` (the default: Next is always on)
 - `Temperature: 0` sets the lesson model's temperature from this step on
 - `New chat each time: yes` starts a fresh chat after each reply, so every
   try sends the model the same words; the guide lists the replies
@@ -298,6 +298,29 @@ code block (```` ```dart ````, ten lines or so) keep their shape in the guide.
 
 Other lines that look like options (such as `Ask: What's my name?`) are just
 text.
+
+## Pictures and voice
+
+The practice chat has the attach button (when the lesson's model reads
+files), the mic and read-aloud wherever the device does. A lesson about
+photos needs `requires: { vision: true }`.
+
+## Skills, notes, servers and models
+
+A `## Try it` in the practice chat can have `Open:`, which puts a button in
+the step. What it opens belongs to the lesson and goes away with it, except
+a model, which the learner keeps:
+
+| `Open:` | The button |
+| --- | --- |
+| `settings.skills` | the practice chat's skills, to add or turn off |
+| `settings.memory` | the notes the model kept; also needs `setup: { memory: true }` in the front matter |
+| `mcp.addDemo` | connects a small MCP server that makes colour palettes (`Wait for: a server is connected`) |
+| `settings.mcpServers` | the tools the model has now |
+| `settings.models` | the app's model setup; a model added there joins the lesson (`Wait for: a model is added`) |
+| `talk.start` | talk mode, for as long as the steps name it |
+
+Any other `Open:` needs `runs_in: app`.
 
 ## Lessons in the app
 

@@ -105,6 +105,14 @@ model can search and read the documents and "send" pretend email that
 the app asks about first. *Text that gives orders* in Learn AI 2 is the
 full example.
 
+## Skills, notes, servers and talk
+
+A `Try it` in the practice chat can put a button in the step with `Open:`:
+`settings.skills`, `settings.memory`, `mcp.addDemo` (a small demo server),
+`settings.mcpServers`, `settings.models` or `talk.start`. What the learner
+adds there goes away with the lesson, except a model. *Know-how in a folder*
+in Learn AI 2 is an example, and it runs in AI Player and Switchboard alike.
+
 ## Lessons inside the app
 
 A lesson about the app itself runs in the app, with the guide docked

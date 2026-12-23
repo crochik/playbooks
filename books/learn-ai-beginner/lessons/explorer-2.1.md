@@ -12,7 +12,7 @@ summary: The model that comes with your phone or computer is free and private. F
 
 ## Read
 Recent iPhones, iPads and Macs ship with a model (Apple Intelligence), and
-some Android phones do too. Switchboard calls it Built-in AI. Nothing to
+some Android phones do too. This app calls it Built-in AI. Nothing to
 download, nothing to pay, and it never leaves the device.
 
 If the chip at the top doesn't say Built-in AI, pick it from the chat's ⋯

@@ -6,15 +6,14 @@ title: Speaking back
 level: beginner
 minutes: 5
 runs_on: local
-runs_in: app
+requires: { tools: none, context: 4K }
 summary: Have a reply read aloud by your device's voice, and see where natural voices come from.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
-A model writes text; a separate voice turns it into sound. Under each
-reply, Read the reply aloud plays it with a voice.
+A model writes text; a separate voice turns it into sound. The speaker
+button at the top of the practice chat, Read the reply aloud, plays the
+latest reply with a voice.
 
 ## Predict
 Which voice reads it, unless you've chosen a cloud one?
@@ -25,9 +24,10 @@ Which voice reads it, unless you've chosen a cloud one?
 
 ## Try it
 Wait for: a reply
+Prompt: Tell me a two-sentence bedtime story about a sleepy owl.
 
 Ask for something worth hearing, such as: Tell me a two-sentence bedtime
-story about a sleepy owl. Then press Read the reply aloud under the answer.
+story about a sleepy owl. Then press the speaker to hear the answer.
 
 ## What happened
 ### If right

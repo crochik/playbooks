@@ -21,6 +21,7 @@ and change it.
 steps to a reviewer that checks other playbooks) and a lesson that teaches
 the core idea by doing.
 
-No code needed. Every example runs on a free model on your device. You
-need Switchboard on a computer to write, and a strong model helps once,
+No code needed. Every example runs on a free model on your device, in AI
+Player too, and so does the lesson. To write and change playbooks you need
+Switchboard on a computer, and a strong model helps once,
 when a playbook is prepared.

@@ -7,13 +7,14 @@ and saves it as an .eml file in the chat's own files. Then it shows a table.
 Needs: Files.
 
 Asks for:
-- inbox: a drive or folder with the .eml files, like /Inbox
+- inbox: a drive or folder with the .eml files, like /Inbox; /chat is the files added here (default: /chat)
 - tone: how replies should sound (default: warm and brief)
 
 ## Find the emails
 Use Files › list
 - path: **inbox**
 - glob: *.eml
+- exclude: chat/replies/**
 - format: paths
 Call them **emails**.
 

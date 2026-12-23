@@ -58,7 +58,8 @@ anything published after it ran. It doesn't look at a company's accounts.
 ## Make your own
 
 The shape works for any question with evidence behind it: look up, measure,
-then ask fixed questions. Make a copy and change the searches and the
-questions, for a product to buy or a town to move to. A field of the kind
+then ask fixed questions. In Switchboard on a computer, make a copy and
+change the searches and the questions, for a product to buy or a town to
+move to. A field of the kind
 `yes or no: …`, `one of a, b or c: …` or `a scale of low, medium, high: …`
 goes to the decision model.

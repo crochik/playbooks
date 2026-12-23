@@ -74,5 +74,5 @@ providers whose terms keep data private, or no cloud at all.
 
 ## Local vs cloud
 The pattern: private or offline goes on the device, long or hard goes to
-the cloud, and short everyday jobs go wherever is free. Switchboard lets
-you choose per chat.
+the cloud, and short everyday jobs go wherever is free. In a chat you can
+switch model from its ⋯ menu.

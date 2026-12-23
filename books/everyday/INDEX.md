@@ -71,12 +71,14 @@ drafts a reply and saves it as an .eml file in the chat's own files, then
 shows everyone in a table.
 
 *Use it for* a pile of exported messages: a support inbox, replies to a
-form, a backlog. Pick the folder as a drive, or mount it in a chat and ask
-the chat to run it. It does up to 100 emails a run.
+form, a backlog. In AI Player, add the emails when it asks for files. In
+Switchboard, pick the folder as a drive, or mount it in a chat and ask the
+chat to run it. It does up to 100 emails a run.
 
 ## Make your own
 
-Open any of these and use **Make a copy** to change a step, or start one
+AI Player runs playbooks; Switchboard on a computer writes them. There, open
+any of these and use **Make a copy** to change a step, or start one
 with **New playbook** and **Ask AI** to draft it. A good first change: add
 a step to Compare options that asks for your budget and rules out what
 goes over it.

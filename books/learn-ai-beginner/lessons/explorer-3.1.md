@@ -85,8 +85,8 @@ Why did it know your name in the first chat?
 - It looked you up
 
 ### Why
-Apps that seem to remember you save notes and add them to what they send. In
-Switchboard that is called memory.
+Apps that seem to remember you save notes and add them to what they send. That
+is usually called memory.
 
 ## Local vs cloud
 Cloud models don't remember either. A long chat costs more on a cloud model,

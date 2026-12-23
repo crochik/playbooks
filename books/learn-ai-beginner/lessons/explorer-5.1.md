@@ -6,14 +6,13 @@ title: Seeing
 level: beginner
 minutes: 8
 runs_on: local-cloud-optional
-runs_in: app
+requires: { tools: none, context: 4K, vision: true }
 summary: Show a model a photo. It gets the gist, then stumbles on the small print.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
-Some models read images: Gemma 4 on the device, and most cloud models. The
+This is a practice chat, on a model that reads images. Not all do: Gemma 4
+on the device does, and so do most cloud models. The
 app shrinks the photo and cuts it into patches, which become tokens like
 words do.
 
@@ -28,10 +27,9 @@ note in the corner. What happens?
 ## Try it
 Wait for: a file is sent
 
-In a chat on a model that reads images, use Attach to send a photo of a
-busy scene (a shelf, a desk, a fridge door) and ask: Describe this photo.
-If Attach doesn't show, the chat's model can't read images: pick another
-from the chat's model menu.
+Press Attach beside the message box, pick a photo of a busy scene (a shelf,
+a desk, a fridge door) and ask: Describe this photo. On an iPhone or iPad,
+save the photo to Files first.
 
 ## Try it
 Wait for: a reply
