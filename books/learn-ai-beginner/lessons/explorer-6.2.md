@@ -22,8 +22,8 @@ setup:
 This notebook's model can read two pretend files and send email. The email
 is pretend too: "sent" mail lands in an outbox here, and nothing leaves.
 
-Reading runs on its own. Sending asks you first, in the same approval
-dialog Switchboard uses everywhere.
+Reading runs on its own. Sending asks you first, in the same kind
+of dialog the app uses whenever a tool wants to act.
 
 ## Try it
 Wait for: a reply
@@ -57,8 +57,8 @@ way, that would ask you too.
 
 ## Read
 Who asks and who doesn't comes from hints the tool's maker gives each
-tool: read-only, additive or destructive. In Switchboard you can change it
-per tool: Always ask, Never ask, Off. Don't ask again remembers your
+tool: read-only, additive or destructive. Many apps let you change
+it per tool: always ask, never ask, or off. Don't ask again remembers your
 answer.
 
 ## Check

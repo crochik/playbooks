@@ -6,15 +6,17 @@ title: Hearing you
 level: beginner
 minutes: 6
 runs_on: local
-runs_in: app
+requires: { tools: none, context: 4K }
 summary: "Dictate a message. The model never hears you: something else turns your voice into text first."
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
+The practice chat has a mic button, Dictate, beside the message box.
+Whatever you say becomes text in the box, which you can fix before sending.
+Your device may ask to use the microphone the first time.
 
-The chat's composer has a mic button, Dictate. Whatever you say becomes
-text in the box, which you can fix before sending.
+No mic button? This device can't listen: type the sentence instead, and
+read on.
 
 ## Predict
 When you dictate, what does the chat model get?
@@ -45,7 +47,7 @@ numbers are where it slips most.
 Where does your voice go? It depends on the device: many phones and
 computers recognize speech on the device, but some send audio to the
 system's servers for some languages. Your system's privacy or dictation
-settings say which. Switchboard can also send dictation to a cloud model,
+settings say which. Some apps can send dictation to a cloud model instead,
 which handles noise and accents better.
 
 ## Check

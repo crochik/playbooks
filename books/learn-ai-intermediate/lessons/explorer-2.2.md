@@ -6,13 +6,11 @@ title: Download a brain
 level: intermediate
 minutes: 12
 runs_on: local
-runs_in: app
+requires: { tools: none, context: 4K }
 summary: A downloaded model is a file of numbers. See what its size buys, and what it costs your memory, speed and battery.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
 A downloaded model is one big file. Its size comes from its parameters,
 billions of numbers learned in training, squeezed to a few bits each.
 "Gemma 4 E2B" means about 2 billion effective parameters; Gemma 3 1B has 1
@@ -30,10 +28,10 @@ with 8 GB of memory: what happens to your other apps?
 Open: settings.models
 Wait for: nothing
 
-The AI providers page is open. Choose Add a model, then a downloaded model,
-and read the list without downloading: each model shows its download size,
-and the list marks which fit this device and which it recommends. Press
-Next here when you've had a look.
+Press the button, choose the free kind that runs on this device, and read
+the list. You don't have to download anything: each model shows its
+download size, and the list marks which fit this device and which it
+recommends. Close it and press Next when you've had a look.
 
 ## What happened
 ### If right
@@ -54,17 +52,19 @@ You give a 1B and a 4B model the same question. What's the trade-off?
 
 ## Try it
 Wait for: a reply
+Prompt: Explain why the sky is blue in two sentences.
 
-If you have a downloaded model, pick it in a chat and ask: Explain why the
-sky is blue in two sentences. Under the reply, the stats line shows how
-fast it wrote, in tokens per second.
+If you have a downloaded model, pick it from the chat's ⋯ menu; any model
+will do. Ask: Explain why the sky is blue in two sentences. The line under
+the reply shows how fast it wrote, in tokens per second.
 
 ## Try it
 Wait for: nothing
 
-If you have a second downloaded model of a different size, switch to it
-from the chat's ⋯ menu and ask the same thing. Compare the speed in the
-stats lines, and which answer you'd rather have.
+If you have a second model of a different size, start a new chat with the
+button at the top, switch to it from the ⋯ menu and ask the same thing.
+Compare the speed under the replies, and which answer you'd rather have.
+With one model, press Next.
 
 ## What happened
 ### If right
@@ -80,8 +80,7 @@ battery faster.
 ## Read
 Every model in the list has a model card on Hugging Face, where its makers
 say what it was trained for, its window size, its license and its known
-weaknesses. Reading one before you download is a good habit (Switchboard
-lesson 5.7 shows how to browse them).
+weaknesses. Reading one before you download is a good habit.
 
 ## Check
 You'll be offline for a week with a phone that has 6 GB of memory. Which

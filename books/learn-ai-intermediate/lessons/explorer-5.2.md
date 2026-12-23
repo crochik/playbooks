@@ -6,13 +6,11 @@ title: Making pictures
 level: intermediate
 minutes: 8
 runs_on: cloud-required
-runs_in: app
+requires: { tools: none, context: 4K }
 summary: Image models paint from words. Change one word and see how much the picture moves, and what each one costs.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
 Making pictures needs a cloud model today: image models are too big and
 slow for most phones and laptops. So this is the one lesson that costs
 money, usually a few cents per image, more for large or high-quality ones.
@@ -27,12 +25,19 @@ You generate "a red bicycle leaning on a blue door", then change only
 - An error, it already made that one
 
 ## Try it
+Open: settings.models
 Wait for: nothing
 
-If you have a cloud model that makes images (a Gemini or OpenAI image
-model, on the AI providers page), pick it in a chat and ask for: a red
-bicycle leaning on a blue door, morning light. Then ask again with green
-instead of red. Press Next when you've seen both, or to skip.
+You need a cloud model that makes images, such as a Gemini one with
+"image" in its name. If you don't have one, the button adds one with your
+own key from Google. To read along instead, press Next.
+
+## Try it
+Wait for: nothing
+
+Pick the image model from the chat's ⋯ menu and ask for: a red bicycle
+leaning on a blue door, morning light. Then ask again with green instead
+of red. Press Next when you've seen both, or to skip.
 
 ## What happened
 ### If right

@@ -6,13 +6,11 @@ title: Know-how in a folder
 level: intermediate
 minutes: 10
 runs_on: local
-runs_in: app
+requires: { tools: basic, context: 4K }
 summary: A skill is instructions the model loads only when it needs them. Add one and watch it load.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
 Instructions go with every request (3.2), so long ones cost room on every
 message. A skill is different: the model sees only its name and a
 one-line description, and loads the full instructions when a request needs
@@ -30,8 +28,9 @@ Peru. Does the model read the skill?
 Open: settings.skills
 Wait for: nothing
 
-The Skills page is open. Choose Import skill, then Paste, paste the text
-below, and choose Add and enable. Press Next here when it's listed.
+Copy the text below with the button on its corner, then open Skills. Choose
+Import skill, then Paste, paste it, and choose Add and enable. Close Skills
+and press Next when it's listed. It lasts as long as this lesson.
 
 ```
 ---
@@ -45,11 +44,17 @@ Say how you'll use it or what it meant in the second. End with
 
 ## Try it
 Wait for: a reply
+Prompt: What's the capital of Peru?
 
-In a chat, ask: What's the capital of Peru?
+Ask: What's the capital of Peru?
+
+## Look
+This is what the app sent. The instructions name the skill and its one-line
+description, and nothing about three sentences or Warmly.
 
 ## Try it
 Wait for: a reply
+Prompt: Write a thank-you note to my aunt for the green scarf she knitted.
 
 Now ask: Write a thank-you note to my aunt for the green scarf she knitted.
 Look for a tool line above the answer: the model calling load_skill.
@@ -79,5 +84,4 @@ on small models.
 
 ## Local vs cloud
 Skills work the same on every model; it's the model that decides when to
-load one, and bigger models decide more reliably. Turn the skill off on
-the Skills page when you're done if you don't want it.
+load one, and bigger models decide more reliably.

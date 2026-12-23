@@ -6,13 +6,11 @@ title: Plug in a server
 level: intermediate
 minutes: 10
 runs_on: local
-runs_in: app
+requires: { tools: basic, context: 4K }
 summary: An MCP server is a plug for tools. Connect one, read what it offers, and see the model pick from it.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
 Apps used to build every tool themselves. MCP (Model Context Protocol) is a
 shared plug: anyone can write a server that offers tools, and any app that
 speaks MCP can connect to it. Servers can run on your computer or on the
@@ -29,16 +27,16 @@ When a server connects, what does the model get to see about its tools?
 Open: mcp.addDemo
 Wait for: a server is connected
 
-Switchboard has a small demo server built in. It's being added now, and
-connects on its own.
+This app has a small demo server built in, which makes colour palettes.
+Connect it. It stays in this lesson.
 
 ## Try it
 Open: settings.mcpServers
 Wait for: nothing
 
-This is the MCP servers panel. Open the demo server and read its tools:
-the name and description of each is exactly what the model reads to
-decide when to use it. Press Next when you've had a look.
+Look at what the model can use now. The name and description of the tool
+are exactly what it reads to decide when to use it. Close the list and
+press Next when you've had a look.
 
 ## What happened
 ### If right
@@ -53,9 +51,12 @@ used well and one that's ignored.
 
 ## Try it
 Wait for: a reply
+Prompt: I'm painting my kitchen like an autumn forest. Pick some colours for me.
+Expect: it calls the palette tool
 
-Back in a chat, ask for something the demo tool does, in your own words.
-Its answer may arrive as an interactive card drawn by the server.
+Ask for colours in your own words, without naming the tool: I'm painting my
+kitchen like an autumn forest. Pick some colours for me. Look for the tool
+line above the answer.
 
 ## Check
 You find an MCP server online that promises to manage your files. What do

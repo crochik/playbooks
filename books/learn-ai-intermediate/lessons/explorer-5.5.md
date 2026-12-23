@@ -6,13 +6,11 @@ title: A real conversation
 level: intermediate
 minutes: 10
 runs_on: local-cloud-optional
-runs_in: app
+requires: { tools: none, context: 4K }
 summary: Talk to the model out loud. See the three steps behind it, and why live voice feels so different.
 ---
 
 ## Read
-This lesson runs in Switchboard itself; I'll stay beside the app.
-
 Talk mode chains what you saw in 5.3 and 5.4: hear you, turn it into text,
 ask the model, then read the reply aloud. Three steps, each taking a
 moment.
@@ -29,31 +27,36 @@ device?
 Open: talk.start
 Wait for: nothing
 
-Talk mode is on. Ask a question out loud, something with a short answer.
-Notice the pause between you stopping and it starting: that's the three
-steps. Press Next when it has answered.
+Start talking and ask a question out loud, something with a short answer.
+The first time, your device asks to use the microphone. Notice the pause
+between you stopping and it starting: that's the three steps. Press Next
+when it has answered.
+
+If this device can't listen, read along.
 
 ## Try it
+Open: talk.start
 Wait for: nothing
 
-Ask a longer question, and while it answers, start talking over it. Then
-press Next.
+Ask for something longer, like a short story. While it's reading aloud,
+start talking over it: it doesn't hear you. Press Speak another request and
+it stops and listens again. Then press Next.
 
 ## What happened
 ### If right
 Right. Each turn waits for the steps in order: listen, transcribe, think,
-speak. Talking over it means stopping and starting the chain again.
+speak. It can't listen while it speaks, so you had to stop it and start the
+chain again.
 
 ### If wrong
-On the device it's a chain: listen, transcribe, think, speak. Talking over
-it means stopping and starting the chain again, so it never feels quite
-like a person.
+On the device it's a chain: listen, transcribe, think, speak. It can't
+listen while it speaks, so you had to stop it and start the chain again. It
+never feels quite like a person.
 
 ## Read
 Live voice models work differently: one model hears sound and answers in
 sound, streaming both ways at once. They can be interrupted mid-word and
-hear your tone. In Switchboard, talk mode can use one when you've added a
-provider that offers it (Live voice in talk mode).
+hear your tone. The voice modes of the big AI apps work this way.
 
 ## Check
 Why is live voice faster to answer?

@@ -83,5 +83,4 @@ too, if the summary skips them, but it's designed to keep what matters.
 ## Local vs cloud
 Small models on the device need these tricks sooner, because their window
 is small. On a cloud model a short history also saves money, since every
-request bills for all of it. In Switchboard, Switchboard lesson 2.7 shows
-the setting for long chats on small models.
+request bills for all of it.

@@ -14,8 +14,8 @@ summary: An embedding turns a sentence into a list of numbers, so "close in mean
 Search by meaning starts with an embedding model. It reads a sentence and
 gives back a list of numbers, a point on a map with hundreds of
 directions. It's trained so that sentences that mean similar things land
-near each other. Switchboard can run one on the device (EmbeddingGemma, or
-the one built into Apple devices).
+near each other. Some are small enough to run on your own device
+(EmbeddingGemma, or the one built into Apple devices).
 
 ## Predict
 Which sentence lands closest to "My car won't start"?

@@ -57,7 +57,7 @@ every day and covers the lake on day 48. On what day does it cover half?
 (Day 47.)
 
 Some models now do this on their own: thinking models (Qwen3, many cloud
-models) write hidden working before the answer. In Switchboard it shows
+models) write hidden working before the answer. Here it shows
 folded above the reply as Thought process.
 
 ## Check
@@ -75,4 +75,3 @@ and maths.
 ## Local vs cloud
 Thinking costs time, and on a cloud model you pay for thinking tokens as
 output. Use it for puzzles, maths and plans, not for quick replies.
-Switchboard lesson 2.5 shows thinking models in the app.

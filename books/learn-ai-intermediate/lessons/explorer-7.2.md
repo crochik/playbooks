@@ -74,6 +74,6 @@ Word search is exact and fast; meaning search catches different words for
 the same thing. Good search uses both and merges the results.
 
 ## Local vs cloud
-Both kinds of search can run on the device. Switchboard uses meaning, with
-an on-device embedding model, to suggest tools. Cloud search services do
+Both kinds of search can run on the device. An app can do
+it with a small embedding model, and nothing leaves. Cloud search services do
 the same at bigger scale, with your documents stored on their servers.

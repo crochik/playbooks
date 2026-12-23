@@ -11,8 +11,7 @@ model:
 
 # Write your own playbooks
 
-Two lessons on the idea behind playbooks, and on writing one with the
-editor's AI chat.
+A lesson on the idea behind playbooks.
 
 ## Switchboard
 
@@ -20,4 +19,3 @@ editor's AI chat.
 Write the jobs you repeat as steps a small model does well.
 
 - [6.1 Split a job into steps](lessons/switchboard-6.1.md)
-- [6.2 Write a playbook with AI](lessons/switchboard-6.2.md)

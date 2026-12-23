@@ -73,11 +73,12 @@ monthly.
 ## Read
 Three ways to pay: free tiers (limited, and your chats may be used to
 improve the service), subscriptions (a flat fee for an app like ChatGPT or
-Claude, with limits), and API keys like Switchboard uses (pay exactly what
+Claude, with limits), and API keys like this app uses (pay exactly what
 you use, usually not used for training). A model on your device is free
 per message.
 
 ## Local vs cloud
 This lesson cost nothing: it ran on this device. On a cloud model, the
-stats line under each reply in Switchboard shows the tokens and the cost.
+line under each reply shows the tokens, and the cost when the app knows the
+price.
 Short chats and new chats keep cloud bills small.
