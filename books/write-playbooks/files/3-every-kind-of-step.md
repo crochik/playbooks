@@ -11,7 +11,7 @@ It uses most of what's here.
 
 A step's first words decide what runs it. A step that starts with one of
 the app's own phrases (*For each*, *Keep only*, *If*, *Ask me*, *Show
-me*, *Use*, *Call them*, …) is run by the app, with no model. Anything
+me*, *Use*, *Sort*, *Call them*, …) is run by the app, with no model. Anything
 else is **prose**, and a model writes it. The app's phrases read like
 English on purpose: a person should be able to read a playbook without
 knowing there's a format.
@@ -70,6 +70,26 @@ Two limits keep runs sane: at most 100 items, and no loop inside a loop.
 If you need one, the inner part is a playbook of its own, which this one
 can call (chapter 5).
 
+## Copying fields, with no model
+
+When a step only picks fields an item already has, such as the name and
+phone from what a tool returned, end the line with `copy:`
+
+```markdown
+## Contacts
+For each of the **leads**, copy:
+- name: **first name** **last name**
+- phone: **mobile** or **phone** or "missing"
+- city: **address city**
+```
+
+The app fills these in itself, so it is instant and nothing gets
+mistyped. Each field is only names in bold: side by side they are joined,
+and `or` gives something to use when the one before is empty. Use the
+item's own field names, as words: `createdDate` is **created date**, and
+**address city** is the `city` inside `address`. Describe a field in words
+instead and a model fills it, one request per item.
+
 ## Keeping some and leaving out others
 
 ```markdown
@@ -81,6 +101,18 @@ Call them **to buy**.
 `Keep only the **items** where …` and `Leave out the **items** whose …`
 filter a list. When the condition is one the app can check itself (below)
 no model is asked; otherwise a model judges each item.
+
+## Putting a list in order
+
+```markdown
+## By aisle
+Sort the **to buy** by **aisle**, A to Z.
+```
+
+The app sorts by a field the items have: `newest first`, `oldest first`,
+`highest first`, `lowest first` or `A to Z`. Items without the field come
+last. Don't ask a model to sort; it loses rows. When a tool can return its
+results in order, let the tool do it.
 
 ## Naming a result
 
@@ -133,8 +165,8 @@ stops halfway to ask is fine when it must, annoying when it needn't.
 
 These get chapters of their own:
 
-- `Check: <yes-or-no question>` and a step that is only a question:
-  chapter 4.
+- `Check: <yes-or-no question>`, a step that is only a question, and
+  `Done when:`, the list every result is held against: chapter 4.
 - `Use Source › tool with …` calls one of the app's tools, and `Needs:`
   and `Set up …` say what a playbook needs: chapter 5.
 
@@ -146,6 +178,7 @@ In a copy of [Recipe to shopping list](../playbooks/shopping-list.md):
 2. Change *Ingredients* to scale the amounts for **people**.
 3. Add a step after *To buy* that leaves out the pantry items:
    `Leave out the **to buy** whose aisle is pantry.`
+4. Sort what is left by **aisle**, A to Z, before it is shown.
 
 Prepare and run it with a recipe for four. Look at the Steps tab: which
 steps did the app run itself?

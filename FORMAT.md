@@ -54,6 +54,67 @@ part of a tool's result goes by the step's name and then its own
 apps from before December 2026 leave its book out of the list. See
 [Research a stock](books/research-a-stock/INDEX.md) for all of it at work.
 
+### Saying what a good result is: `Done when:`
+
+A playbook can list what is true of a good result, at the top, after
+`Needs:` and `Asks for:`. Every run is held against the list.
+
+```markdown
+Done when:
+- there are at most 10 **leads**
+- the **leads** are newest first by **created date**
+- the **contacts** have only name, email, phone and city
+- every **name** is filled in
+- every **email** contains "@" or is "missing"
+```
+
+Write one plain sentence per line, about a step's result in bold. The app
+checks these forms itself, exactly and with no model:
+
+| About | Write |
+| --- | --- |
+| How many | `there are no`, `at most 10`, `at least 1` or `exactly 3`, then `**leads**` |
+| Columns | `the **contacts** have only name, email and city`: these, no more and no fewer |
+| Order | `the **leads** are newest first by **created date**`, or oldest, highest or lowest first |
+| Every row, or one text | `every **email** …` or `the **reply** …`, then `is filled in`, `is empty`, `is "a" or "b"`, `is not "a"`, `is yes`, `contains "a"`, `does not contain "a"`, `starts with "a"`, `is at most 60 words` or `is over 100` |
+
+Put `or` between two of the last kind to allow either. When two lists have
+the same field, say which: `every **email** in the **contacts** is filled in`.
+A model judges any other sentence after the run, such as
+`the **reply** answers every question`.
+
+When a line fails and a model wrote that part, the run does the step once
+more, told what was wrong, unless a later step asks or changes something.
+If it still fails, the result shows with what is wrong above it, and a run
+stops to ask before a step that changes something. Write rules that
+hold on every run, never a value from one of them.
+
+### Picking fields and sorting with no model
+
+Two steps rearrange a list exactly, with no model:
+
+```markdown
+## Contacts
+For each of the **leads**, copy:
+- name: **first name** **last name**
+- email: **email** or "missing"
+- phone: **mobile** or **phone** or "missing"
+- city: **address city**
+
+## Newest
+Sort the **leads** by **created date**, newest first.
+```
+
+- **Copy** fills each field from the item's own fields, by name: `createdDate`
+  is `**created date**`, and `**address city**` is `city` inside `address`.
+  Names side by side are joined; after `or` comes what to use when the one
+  before is empty. A field described in words goes to a model instead, one
+  request per item.
+- **Sort** takes `newest`, `oldest`, `highest` or `lowest first`, or
+  `A to Z`. Items without the field come last.
+
+`Done when:`, copy and sort need an app from after 27 December 2026.
+
 A book can hold playbooks, lessons or both. The folder name is the book's
 id: lower case letters, digits, dots and dashes.
 
