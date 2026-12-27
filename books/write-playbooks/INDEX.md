@@ -34,10 +34,12 @@ change to make in the editor.
 2. [Your first playbook](files/2-first-playbook.md): from a job you do to
    a playbook that runs, line by line.
 3. [Every kind of step](files/3-every-kind-of-step.md): asking, writing,
-   answers with fields, loops, filters, conditions, results. The
+   answers with fields, loops, copying, filters, sorting, conditions,
+   results. The
    reference you'll come back to.
 4. [Checks that catch mistakes](files/4-checks.md): how to say what good
-   looks like, and how to retry without looping forever.
+   looks like, how to retry without looping forever, and the `Done when:`
+   list every run is held against.
 5. [Tools and what a playbook needs](files/5-tools-and-needs.md): calling
    the app's tools and MCP servers, files and drives, notes, and what
    keeps a run safe.

@@ -86,6 +86,34 @@ If **owner** is empty, go to Find owner, at most once.
 
 These cost nothing, take no time and never disagree with themselves.
 
+## Say what a good result is: Done when
+
+A check decides what happens inside a run. `Done when:` looks at what came
+out, on every run. It goes at the top, after **Needs** and **Asks for**:
+
+```markdown
+Done when:
+- there are at least 3 **headlines**
+- the **best** is at most 12 words
+- the **best** says only what the **article** says
+```
+
+Write one sentence per line, about a step's result in bold. The app checks
+the first two itself: it counts, compares columns and order, and looks for
+text or an empty field. A model judges the third, after the run. FORMAT.md
+in the repository lists every form the app knows; prefer those.
+
+If a line fails, the app has the model do that part once more when it can.
+If it still fails, the result shows with what is wrong above it. A run
+also stops to ask before a step that changes something, such as sending an
+email.
+
+- **Write what holds every time**: how many, which columns, what order,
+  which format. Not a name or a number from one run, since the next run has
+  other data.
+- **Say "at most 10", not "exactly 10"**, when there may be fewer.
+- **Three to six lines are plenty.**
+
 ## Where checks go
 
 - **After any step whose mistakes would be expensive later**: before a
@@ -106,6 +134,9 @@ second check after *Pick*:
 Is the **best** one of the **headlines**, word for word?
 If not, go to Pick, at most twice.
 ```
+
+Then add a `Done when:` list at the top with `the **best** is at most 12
+words`.
 
 Run it on a short article. Then open the run's steps: each check shows
 its question, its answer, and whether it went back.

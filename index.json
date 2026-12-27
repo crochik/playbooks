@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generated": "2026-12-23T22:37:47.123712Z",
+  "generated": "2026-12-27T23:09:07.990797Z",
   "playbooks": [],
   "packs": [
     {
@@ -164,12 +164,12 @@
       "folder": "books/write-playbooks",
       "files": {
         "COVER.md": "sha256:c4d41a81b9e1898fe92b8812a3315bf30fb7f826b309bf00d2d1781395624228",
-        "INDEX.md": "sha256:7891111a81e3aa342eeb7a93638c974bb65d1e69d0bbc52d7d5671b8f87e64e6",
+        "INDEX.md": "sha256:0afc5076d36dbade4e52d4fe7aeda8b9a67ee37b8186bfba3b1fd9e2c317e8e8",
         "README.md": "sha256:9cb4dfef750eb506d64b3094f692cec799aef8921c18685d2891907c5061d4b5",
         "files/1-think-in-steps.md": "sha256:2f81bb302c751c98ec685a03924460b1b60018c85de0b15b0ed48f35d1ab922e",
         "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
-        "files/3-every-kind-of-step.md": "sha256:d150e29ff61516fd21e7f71414e18f15dab7410977611d8a44c60c1ff741cc7c",
-        "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
+        "files/3-every-kind-of-step.md": "sha256:f9e3529caa3fcc13e282117ca4ae22a97c4b34e3a615211c63db801955e10adc",
+        "files/4-checks.md": "sha256:b52ca297ee1f40f5adaab4244975c86d29a91f183cc01ce21944f49b661ba415",
         "files/5-tools-and-needs.md": "sha256:39c26f700fddd341db5c926e84e93e39125393fed694199d42683b4b0fe885c6",
         "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
         "files/7-write-a-lesson.md": "sha256:c848d02a7c97aa7a5509f9b27e005ade99a6dd7bf865b0b330df181b06eb4fb6",
@@ -447,12 +447,12 @@
       "folder": "books/write-playbooks",
       "files": {
         "COVER.md": "sha256:c4d41a81b9e1898fe92b8812a3315bf30fb7f826b309bf00d2d1781395624228",
-        "INDEX.md": "sha256:7891111a81e3aa342eeb7a93638c974bb65d1e69d0bbc52d7d5671b8f87e64e6",
+        "INDEX.md": "sha256:0afc5076d36dbade4e52d4fe7aeda8b9a67ee37b8186bfba3b1fd9e2c317e8e8",
         "README.md": "sha256:9cb4dfef750eb506d64b3094f692cec799aef8921c18685d2891907c5061d4b5",
         "files/1-think-in-steps.md": "sha256:2f81bb302c751c98ec685a03924460b1b60018c85de0b15b0ed48f35d1ab922e",
         "files/2-first-playbook.md": "sha256:d19520f449041cacc1f6a1e3757596e753fbcc1cc50167cc219baf4b0296734b",
-        "files/3-every-kind-of-step.md": "sha256:d150e29ff61516fd21e7f71414e18f15dab7410977611d8a44c60c1ff741cc7c",
-        "files/4-checks.md": "sha256:eef835d35da603eb9998ac426c73c576c83a6ff3aa2982b597ffa3f0133ed228",
+        "files/3-every-kind-of-step.md": "sha256:f9e3529caa3fcc13e282117ca4ae22a97c4b34e3a615211c63db801955e10adc",
+        "files/4-checks.md": "sha256:b52ca297ee1f40f5adaab4244975c86d29a91f183cc01ce21944f49b661ba415",
         "files/5-tools-and-needs.md": "sha256:39c26f700fddd341db5c926e84e93e39125393fed694199d42683b4b0fe885c6",
         "files/6-prepare-test-fix.md": "sha256:24687af54fddbde3c3d0b42ca5ce5310194dac4f7d103dcfb6b5c2782ebc7f37",
         "files/7-write-a-lesson.md": "sha256:c848d02a7c97aa7a5509f9b27e005ade99a6dd7bf865b0b330df181b06eb4fb6",
